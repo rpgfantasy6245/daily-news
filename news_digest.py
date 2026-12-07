@@ -54,7 +54,7 @@ def fetch_news() -> list[dict]:
 
 
 def translate_to_structured_data(articles: list[dict]) -> list[dict]:
-    """使用 Gemini API 將新聞翻譯為繁體中文並回傳結構化 JSON 陣列（含多層備援機制）"""
+    """使用 Gemini API 將新聞翻譯為繁體中文並回傳結構化 JSON 陣列（含雙模型備援機制）"""
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
     raw_text = ""
@@ -80,16 +80,15 @@ def translate_to_structured_data(articles: list[dict]) -> list[dict]:
 {raw_text}
 """
 
-    # 依序嘗試：自動最佳分流模型 -> 輕量高速版（最不容易塞車） -> 標準版
+    # 優先使用官方指定的新帳號高速模型 gemini-3.5-flash-lite，並以 gemini-3.8-flash 作為備援
     models_to_try = [
-        "gemini-flash-latest",
-        "gemini-2.5-flash-lite",
-        "gemini-2.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.8-flash",
     ]
     last_error = None
 
     for model_name in models_to_try:
-        for attempt in range(2):
+        for attempt in range(3):
             try:
                 print(f"正在使用 {model_name} 進行翻譯（第 {attempt + 1} 次嘗試）...")
                 response = client.models.generate_content(
