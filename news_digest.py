@@ -54,7 +54,7 @@ def fetch_news() -> list[dict]:
 
 
 def translate_to_structured_data(articles: list[dict]) -> list[dict]:
-    """使用 Gemini API 將新聞翻譯為繁體中文並回傳結構化 JSON 陣列"""
+    """使用 Gemini API 將新聞翻譯為繁體中文並回傳結構化 JSON 陣列（含自動備援機制）"""
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
     raw_text = ""
@@ -80,14 +80,25 @@ def translate_to_structured_data(articles: list[dict]) -> list[dict]:
 {raw_text}
 """
 
-    response = client.models.generate_content(
-        model="gemini-3.8-flash",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-        ),
-    )
-    return json.loads(response.text)
+    # 主力模型若遇到 503 塞車，會自動重試並切換至備援模型
+    models_to_try = ["gemini-3.8-flash", "gemini-2.5-flash"]
+    for model_name in models_to_try:
+        for attempt in range(2):
+            try:
+                print(f"正在使用 {model_name} 進行翻譯（第 {attempt + 1} 次嘗試）...")
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                    ),
+                )
+                return json.loads(response.text)
+            except Exception as e:
+                print(f"⚠️ {model_name} 暫時忙碌（{e}），等待 5 秒後重試...")
+                time.sleep(5)
+
+    raise RuntimeError("所有備援 AI 模型目前皆忙碌中，請稍後再試。")
 
 
 def build_markdown(today: str, items: list[dict]) -> str:
