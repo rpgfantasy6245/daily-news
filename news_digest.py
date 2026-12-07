@@ -30,6 +30,7 @@ RSS_FEEDS = {
 }
 
 ITEMS_PER_SOURCE = 3
+BATCH_SIZE = 8  # 每次只送 8 則新聞給 AI，大幅降低尖峰時段 503 塞車機率
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
 
@@ -45,7 +46,7 @@ def fetch_news() -> list[dict]:
                         "category": category,
                         "source": source,
                         "title": entry.get("title", "").strip(),
-                        "summary": entry.get("summary", "")[:300].strip(),
+                        "summary": entry.get("summary", "")[:250].strip(),
                         "link": entry.get("link", "").strip(),
                     })
             except Exception as e:
@@ -53,12 +54,10 @@ def fetch_news() -> list[dict]:
     return articles
 
 
-def translate_to_structured_data(articles: list[dict]) -> list[dict]:
-    """使用 Gemini API 將新聞翻譯為繁體中文並回傳結構化 JSON 陣列（含雙模型備援機制）"""
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-
+def translate_batch(client: genai.Client, batch: list[dict], batch_num: int) -> list[dict]:
+    """翻譯單一小批次的新聞（含 3 模型通道與退避重試）"""
     raw_text = ""
-    for idx, item in enumerate(articles, 1):
+    for idx, item in enumerate(batch, 1):
         raw_text += (
             f"[{idx}] 領域: {item['category']} | 媒體: {item['source']}\n"
             f"標題: {item['title']}\n"
@@ -80,17 +79,17 @@ def translate_to_structured_data(articles: list[dict]) -> list[dict]:
 {raw_text}
 """
 
-    # 優先使用官方指定的新帳號高速模型 gemini-3.5-flash-lite，並以 gemini-3.8-flash 作為備援
     models_to_try = [
         "gemini-3.5-flash-lite",
+        "gemini-3.5-flash",
         "gemini-3.8-flash",
     ]
     last_error = None
 
     for model_name in models_to_try:
-        for attempt in range(3):
+        for attempt in range(2):
             try:
-                print(f"正在使用 {model_name} 進行翻譯（第 {attempt + 1} 次嘗試）...")
+                print(f"[第 {batch_num} 批] 使用 {model_name} 翻譯中（嘗試 {attempt + 1}/2）...")
                 response = client.models.generate_content(
                     model=model_name,
                     contents=prompt,
@@ -98,14 +97,29 @@ def translate_to_structured_data(articles: list[dict]) -> list[dict]:
                         response_mime_type="application/json",
                     ),
                 )
-                print(f"✅ 成功透過 {model_name} 完成翻譯！")
+                print(f"✅ [第 {batch_num} 批] 成功透過 {model_name} 完成翻譯！")
                 return json.loads(response.text)
             except Exception as e:
                 last_error = e
-                print(f"⚠️ {model_name} 失敗原因：{e}")
-                time.sleep(8)
+                print(f"⚠️ [第 {batch_num} 批] {model_name} 暫時忙碌：{e}")
+                time.sleep(10)
 
-    raise RuntimeError(f"所有備援模型皆無法完成請求，最後錯誤訊息：{last_error}")
+    raise RuntimeError(f"第 {batch_num} 批翻譯失敗，最後錯誤：{last_error}")
+
+
+def translate_to_structured_data(articles: list[dict]) -> list[dict]:
+    """將全部新聞拆分為多個小批次依序翻譯"""
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    all_translated = []
+
+    for i in range(0, len(articles), BATCH_SIZE):
+        batch = articles[i : i + BATCH_SIZE]
+        batch_num = (i // BATCH_SIZE) + 1
+        translated_batch = translate_batch(client, batch, batch_num)
+        all_translated.extend(translated_batch)
+        time.sleep(2)  # 每批之間稍微停頓 2 秒，保持連線穩定
+
+    return all_translated
 
 
 def build_markdown(today: str, items: list[dict]) -> str:
@@ -266,297 +280,3 @@ def build_html(today: str, items: list[dict]) -> str:
       display: flex;
       justify-content: space-between;
     }}
-    .grid {{
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 18px;
-    }}
-    .card {{
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.18s ease, border-color 0.18s ease;
-    }}
-    .card:hover {{
-      transform: translateY(-2px);
-      border-color: var(--primary);
-    }}
-    .card-top {{
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 12px;
-    }}
-    .source-badge {{
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--primary);
-      background: var(--primary-soft);
-      padding: 3px 10px;
-      border-radius: 6px;
-    }}
-    .cat-badge {{
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      background: var(--badge-bg);
-      padding: 3px 8px;
-      border-radius: 6px;
-    }}
-    .card h2 {{
-      font-size: 1.08rem;
-      font-weight: 700;
-      line-height: 1.45;
-      margin-bottom: 10px;
-    }}
-    .card p {{
-      font-size: 0.92rem;
-      color: var(--text-muted);
-      margin-bottom: 16px;
-    }}
-    .read-link {{
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--primary);
-      text-decoration: none;
-    }}
-    .read-link:hover {{
-      text-decoration: underline;
-    }}
-    .empty-state {{
-      grid-column: 1 / -1;
-      text-align: center;
-      padding: 48px 20px;
-      color: var(--text-muted);
-      background: var(--surface);
-      border-radius: 14px;
-      border: 1px dashed var(--border);
-    }}
-  </style>
-</head>
-<body>
-  <header>
-    <div class="container header-inner">
-      <div class="title-row">
-        <h1>🌍 全球主流媒體每日新聞速覽</h1>
-        <span class="meta">日期：{today} ｜ 更新時間：{updated_time} UTC</span>
-      </div>
-      <div class="controls">
-        <div class="filter-tabs" id="filterTabs"></div>
-        <input type="search" id="searchInput" class="search-box" placeholder="搜尋關鍵字或媒體名稱..." />
-      </div>
-    </div>
-  </header>
-
-  <main class="container">
-    <div class="stats-bar">
-      <span id="countText">載入中...</span>
-      <span>AI 自動編譯・點擊卡片連結閱讀原文</span>
-    </div>
-    <div class="grid" id="newsGrid"></div>
-  </main>
-
-  <script>
-    const NEWS_DATA = {news_json_str};
-    const CATEGORIES = {categories_json_str};
-
-    let currentCategory = "ALL";
-    let searchKeyword = "";
-
-    const filterTabsEl = document.getElementById("filterTabs");
-    const newsGridEl = document.getElementById("newsGrid");
-    const countTextEl = document.getElementById("countText");
-    const searchInputEl = document.getElementById("searchInput");
-
-    function renderTabs() {{
-      const allTabs = [{{ id: "ALL", label: `全部新聞 (${{NEWS_DATA.length}})` }}].concat(
-        CATEGORIES.map(cat => ({{
-          id: cat,
-          label: `${{cat}} (${{NEWS_DATA.filter(n => n.category === cat).length}})`
-        }}))
-      );
-
-      filterTabsEl.innerHTML = allTabs.map(tab => `
-        <button class="tab-btn ${{currentCategory === tab.id ? "active" : ""}}" data-cat="${{tab.id}}">
-          ${{tab.label}}
-        </button>
-      `).join("");
-
-      filterTabsEl.querySelectorAll(".tab-btn").forEach(btn => {{
-        btn.addEventListener("click", () => {{
-          currentCategory = btn.dataset.cat;
-          renderTabs();
-          renderCards();
-        }});
-      }});
-    }}
-
-    function escapeHtml(str) {{
-      return str.replace(/[&<>"']/g, m => ({{
-        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-      }}[m]));
-    }}
-
-    function renderCards() {{
-      const kw = searchKeyword.trim().toLowerCase();
-      const filtered = NEWS_DATA.filter(item => {{
-        const matchCat = currentCategory === "ALL" || item.category === currentCategory;
-        const matchKw = !kw ||
-          item.title_zh.toLowerCase().includes(kw) ||
-          item.summary_zh.toLowerCase().includes(kw) ||
-          item.source.toLowerCase().includes(kw);
-        return matchCat && matchKw;
-      }});
-
-      countTextEl.textContent = `目前顯示 ${{filtered.length}} 則精選新聞`;
-
-      if (filtered.length === 0) {{
-        newsGridEl.innerHTML = `<div class="empty-state">找不到符合條件的新聞，請嘗試切換領域或清除搜尋關鍵字。</div>`;
-        return;
-      }}
-
-      newsGridEl.innerHTML = filtered.map(item => `
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <span class="source-badge">${{escapeHtml(item.source)}}</span>
-              <span class="cat-badge">${{escapeHtml(item.category)}}</span>
-            </div>
-            <h2>${{escapeHtml(item.title_zh)}}</h2>
-            <p>${{escapeHtml(item.summary_zh)}}</p>
-          </div>
-          <div>
-            <a class="read-link" href="${{escapeHtml(item.link)}}" target="_blank" rel="noopener noreferrer">
-              閱讀原文報導 →
-            </a>
-          </div>
-        </article>
-      `).join("");
-    }}
-
-    searchInputEl.addEventListener("input", (e) => {{
-      searchKeyword = e.target.value;
-      renderCards();
-    }});
-
-    renderTabs();
-    renderCards();
-  </script>
-</body>
-</html>"""
-
-
-def send_discord(content: str) -> None:
-    """將 Markdown 內容依 Discord 2000 字元上限自動分段推播"""
-    webhook_url = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
-    if not webhook_url:
-        print("ℹ️ 未設定 DISCORD_WEBHOOK_URL，略過 Discord 推播。")
-        return
-
-    chunks = []
-    current_chunk = ""
-    for line in content.splitlines(keepends=True):
-        if len(current_chunk) + len(line) > 1900:
-            chunks.append(current_chunk)
-            current_chunk = line
-        else:
-            current_chunk += line
-    if current_chunk:
-        chunks.append(current_chunk)
-
-    for idx, chunk in enumerate(chunks, 1):
-        payload = {"content": chunk, "flags": 4}
-        resp = requests.post(webhook_url, json=payload, timeout=15)
-        if resp.status_code not in (200, 204):
-            print(f"⚠️ Discord 第 {idx} 段發送失敗：{resp.status_code} {resp.text}")
-        time.sleep(0.6)
-
-    print(f"✅ Discord 推播完成（共 {len(chunks)} 則訊息）。")
-
-
-def send_email(subject: str, md_content: str) -> None:
-    """將 Markdown 轉換為排版美觀的 HTML 並透過 SMTP 寄出 Email"""
-    sender = os.environ.get("EMAIL_SENDER", "").strip()
-    password = os.environ.get("EMAIL_PASSWORD", "").strip()
-    receiver = os.environ.get("EMAIL_RECEIVER", "").strip()
-
-    if not all([sender, password, receiver]):
-        print("ℹ️ 未完整設定 Email 環境變數，略過 Email 寄送。")
-        return
-
-    html_body = markdown.markdown(md_content, extensions=["extra"])
-    styled_html = f"""
-    <html>
-      <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif; line-height: 1.65; color: #1f2937; max-width: 720px; margin: 0 auto; padding: 20px;">
-        <style>
-          h1 {{ font-size: 22px; border-bottom: 2px solid #2563eb; padding-bottom: 8px; color: #111827; }}
-          h2 {{ font-size: 18px; color: #1d4ed8; margin-top: 24px; }}
-          h3 {{ font-size: 15px; color: #374151; margin-bottom: 6px; }}
-          ul {{ padding-left: 20px; }}
-          li {{ margin-bottom: 10px; }}
-          a {{ color: #2563eb; text-decoration: none; font-weight: 500; }}
-          hr {{ border: none; border-top: 1px solid #e5e7eb; margin: 20px 0; }}
-        </style>
-        {html_body}
-      </body>
-    </html>
-    """
-
-    msg = MIMEMultipart("alternative")
-    msg["Subject"] = subject
-    msg["From"] = sender
-    msg["To"] = receiver
-    msg.attach(MIMEText(md_content, "plain", "utf-8"))
-    msg.attach(MIMEText(styled_html, "html", "utf-8"))
-
-    smtp_server = os.environ.get("SMTP_SERVER", "smtp.gmail.com")
-    smtp_port = int(os.environ.get("SMTP_PORT", "465"))
-
-    try:
-        with smtplib.SMTP_SSL(smtp_server, smtp_port) as server:
-            server.login(sender, password)
-            server.sendmail(sender, [r.strip() for r in receiver.split(",")], msg.as_string())
-        print(f"✅ Email 已成功寄送至 {receiver}。")
-    except Exception as e:
-        print(f"⚠️ Email 寄送失敗：{e}")
-
-
-def main():
-    today = datetime.now().strftime("%Y-%m-%d")
-    print(f"正在抓取 {today} 全球綜合、財經與科技媒體新聞...")
-    articles = fetch_news()
-
-    print(f"共抓取 {len(articles)} 則新聞，正在進行 AI 結構化翻譯...")
-    translated_items = translate_to_structured_data(articles)
-
-    # 1. 生成 Markdown 備份
-    full_markdown = build_markdown(today, translated_items)
-    os.makedirs("news", exist_ok=True)
-    with open(f"news/{today}.md", "w", encoding="utf-8") as f:
-        f.write(full_markdown)
-    with open("LATEST_NEWS.md", "w", encoding="utf-8") as f:
-        f.write(full_markdown)
-
-    # 2. 生成 GitHub Pages 網頁
-    html_page = build_html(today, translated_items)
-    with open("index.html", "w", encoding="utf-8") as f:
-        f.write(html_page)
-
-    print("✅ 已生成 index.html、LATEST_NEWS.md 與每日存檔。")
-
-    # 3. 執行推播通知
-    title = f"🌍 全球主流媒體每日新聞速覽（{today}）"
-    send_discord(full_markdown)
-    send_email(title, full_markdown)
-
-
-if __name__ == "__main__":
-    main()
