@@ -36,6 +36,6 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add news/ LATEST_NEWS.md index.html
+          git add news/ LATEST_NEWS.md news_data.json
           git commit -m "Update daily news & web page: $(date +'%Y-%m-%d')" || exit 0
           git push
