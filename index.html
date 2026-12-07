@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>全球主流媒體每日新聞速覽</title>
+  <style>
+    :root { --bg:#f8fafc; --surface:#fff; --text:#0f172a; --muted:#475569; --border:#e2e8f0; --primary:#2563eb; --soft:#eff6ff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0b1120; --surface:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --border:#334155; --primary:#60a5fa; --soft:rgba(59,130,246,0.15); }
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; padding-bottom:60px; }
+    header { background:var(--surface); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:10; padding:18px 20px; }
+    .wrap { max-width:1100px; margin:0 auto; }
+    .top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px; margin-bottom:14px; }
+    h1 { font-size:1.45rem; }
+    .meta { font-size:0.85rem; color:var(--muted); }
+    .bar { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; }
+    .tabs { display:flex; flex-wrap:wrap; gap:8px; }
+    button { border:1px solid var(--border); background:var(--surface); color:var(--muted); padding:6px 14px; border-radius:999px; cursor:pointer; font-size:0.85rem; }
+    button.active { background:var(--primary); border-color:var(--primary); color:#fff; font-weight:600; }
+    input { padding:7px 14px; border-radius:999px; border:1px solid var(--border); background:var(--bg); color:var(--text); min-width:220px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px; margin-top:20px; padding:0 20px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px; display:flex; flex-direction:column; justify-content:space-between; }
+    .badges { display:flex; justify-content:space-between; margin-bottom:10px; font-size:0.78rem; }
+    .src { color:var(--primary); background:var(--soft); padding:2px 8px; border-radius:6px; font-weight:600; }
+    .cat { color:var(--muted); }
+    .card h2 { font-size:1.05rem; margin-bottom:8px; }
+    .card p { font-size:0.9rem; color:var(--muted); margin-bottom:14px; }
+    a { color:var(--primary); text-decoration:none; font-size:0.85rem; font-weight:600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="top">
+        <h1>🌍 全球主流媒體每日新聞速覽</h1>
+        <span class="meta" id="metaText">讀取最新新聞中...</span>
+      </div>
+      <div class="bar">
+        <div class="tabs" id="tabs"></div>
+        <input type="search" id="search" placeholder="搜尋關鍵字或媒體..." />
+      </div>
+    </div>
+  </header>
+  <main class="wrap"><div class="grid" id="grid"></div></main>
+  <script>
+    let items = [], currentCat = "ALL", kw = "";
+    async function init() {
+      const res = await fetch("news_data.json?t=" + Date.now());
+      const data = await res.json();
+      items = data.items || [];
+      document.getElementById("metaText").textContent = `日期：${data.date} ｜ 更新：${data.updated_at}`;
+      render();
+    }
+    function render() {
+      const cats = ["ALL", ...new Set(items.map(i => i.category))];
+      document.getElementById("tabs").innerHTML = cats.map(c =>
+        `<button class="${c===currentCat?'active':''}" onclick="setCat('${c}')">${c==='ALL'?'全部 ('+items.length+')':c}</button>`
+      ).join("");
+      const list = items.filter(i => (currentCat==="ALL" || i.category===currentCat) &&
+        (!kw || (i.title_zh+i.summary_zh+i.source).toLowerCase().includes(kw)));
+      document.getElementById("grid").innerHTML = list.map(i => `
+        <article class="card">
+          <div>
+            <div class="badges"><span class="src">${i.source}</span><span class="cat">${i.category}</span></div>
+            <h2>${i.title_zh}</h2><p>${i.summary_zh}</p>
+          </div>
+          <a href="${i.link}" target="_blank" rel="noopener">閱讀原文報導 →</a>
+        </article>`).join("");
+    }
+    function setCat(c) { currentCat = c; render(); }
+    document.getElementById("search").addEventListener("input", e => { kw = e.target.value.trim().toLowerCase(); render(); });
+    init();
+  </script>
+</body>
+</html>
