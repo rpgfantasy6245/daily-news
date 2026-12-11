@@ -1,30 +1,24 @@
-# 🌍 全球主流媒體每日新聞速覽（2026-12-10）
+# 🌍 全球主流媒體每日新聞速覽（2026-12-11）
 
 ## 🌍 國際綜合
 
 ### BBC World
 
-- **以色列艾森科特與極端正統派政黨達成協議，在信任投票前擴大執政聯盟** — 反對派領袖艾森科特需要在預計於週四舉行的信任投票中獲得簡單多數，以接替現任總理納坦雅胡。（[閱讀原文](https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss)）
-- **盧比歐批澤倫斯基質疑川普支持是「不知感恩」** — 澤倫斯基先前在採訪中指責川普政府並不想讓烏克蘭贏得對俄羅斯的戰爭，引發美方強烈不滿與回應。（[閱讀原文](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)）
-- **聯準會調升美國利率，並暗示 2027 年可能進一步升息** — 在此之前，川普曾批評高利率「非常不公平」，並表示降息有助於政府償還債務，決議突顯央行獨立性。（[閱讀原文](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss)）
+- **蓋迪·艾森科特贏得信任投票，納坦雅胡遭卸除以色列總理職務** — 曾任以色列軍方參謀長的艾森科特在贏得信任投票、取代長期執政的納坦雅胡後，誓言要「扭轉國家方向」。（[閱讀原文](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)）
+- **黛安娜王妃 580 萬美元「復仇禮服」買家身分揭曉** — 買家計畫將黛安娜王妃於 1994 年穿著的這件經典禮服公開展出，預計明年夏天在巴黎的展覽中亮相。（[閱讀原文](https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss)）
+- **官員指出烏克蘭攻擊俄羅斯城市塔甘羅格，造成 14 人死亡** — 當地官方表示，在週三發生的這起攻擊事件後，目前仍有 9 人下落不明，搜救工作持續進行中。（[閱讀原文](https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss)）
 
 ### The New York Times
 
-- **勒索與恐嚇：重整旗鼓的哈瑪斯試圖展現老大姿態** — 儘管在與以色列的戰爭中遭到重創，居民與官員表示哈瑪斯正重新鞏固其在加薩的統治，並以強硬手段籌措資金。（[閱讀原文](https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html)）
-- **極右翼另類選擇黨在德國勝選，引發歐洲高度震撼** — 旨在防止納粹主義死灰復燃的體制數十年來成功邊緣化極端政黨，如今這道防線宣告破功，引發全歐洲震驚。（[閱讀原文](https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html)）
-- **川普堅稱普丁渴望和平，但歐洲各國領袖完全不買帳** — 歐洲領袖渴望結束俄烏戰爭，但不願接受莫斯科的條件，因此儘管有川普的保證，他們仍持續為長期戰鬥做準備。（[閱讀原文](https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html)）
+- **即時更新：艾森科特在歷史性表決中擊敗納坦雅胡掌權** — 身為中間偏右的前軍方參謀長，蓋迪·艾森科特成功組建少數政府，正式接替班傑明·納坦雅胡成為以色列總理。（[閱讀原文](https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government)）
+- **普丁大秀核武實力，並警告歐洲擴大戰爭風險** — 俄羅斯總統普丁在年度記者會上發表談話，針對烏克蘭的歐洲盟友展開猛烈抨擊，引發國際關注。（[閱讀原文](https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html)）
+- **哥倫比亞發生雙無人機攻擊事件，顯示城市日益成為攻擊目標** — 過去集中在農村戰場的廉價炸藥無人機，如今正日益對城鎮與城市的平民安全構成嚴重威脅。（[閱讀原文](https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html)）
 
 ### The Guardian
 
-- **睡眠品質差有害健康！專家教你如何開始改善睡眠** — 專家分享如何獲得更好的夜間睡眠，並解析為什麼充足睡眠是維持良好健康與整體身心福祉的關鍵要素。（[閱讀原文](https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts)）
-- **姆巴佩梅開二度，皇家馬德里在精采對決中力壓兵工廠** — 這對阿特塔及其球隊來說是個不光彩的夜晚，兵工廠未能展現過去的強勢與強悍，吞下歐冠賽場的失利。（[閱讀原文](https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report)）
-- **據傳前白宮發言人卡洛琳·萊維特將出書，她會大爆川普的內幕嗎？** — 前白宮發言人卡洛琳·萊維特傳出將出版新書，外界高度關注這位前官員是否會在書中揭露白宮內幕與川普政府的真實情況。（[閱讀原文](https://www.theguardian.com/commentisfree/2026/dec/09/karoline-levitt-reportedly-has-a-book-deal-will-she-spill-the-tea-about-trump)）
-
-### Reuters (World)
-
-- **美國參議院未能通過自家的政府撥款法案，聯邦政府關閉危機逼近** — 美國參議院未能順利推進旨在避免聯邦政府關門的自家撥款法案，引發外界對政府預算停擺與行政運作受阻的嚴重擔憂。（[閱讀原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWdkaWJzaktUb0tCM1VsOEw1N2Ffc2wxclBHcDg4MEFvR0YweUgwUXVweldTa1RYRThCX01vdERjMTYyTF8yaS1mcEtSQld3bnIzZnl1d20wMlRmWkY1UUZEYXZyWHA5cFQ2YlpZMTdUc1lkNl9FTURqd2ZEbjVhTjFEcXNERVZISTRPbVJha3d1YmRzeFdnSWIwTlVjeWtMVTBBdjBwbXdpSllTLUoyS3JDclFjZw?oc=5)）
-- **輝達執行長黃仁勳薪資遭大砍至 1 美元，晶片大廠面臨日益嚴峻法律訴訟** — 面對不斷升級的法律糾紛與合規挑戰，晶片巨頭輝達宣布將執行長黃仁勳的年薪大砍至 1 美元，引發市場高度關注。（[閱讀原文](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5)）
-- **川普政府撤銷美國律師協會法學院認證權，雙方衝突進一步升級** — 在持續升級的政治紛爭中，川普政府正式撤銷了美國律師協會長期以來負責法學院評鑑與認證的核心權力。（[閱讀原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5)）
+- **我們透過飲食與運動來延長壽命，但對壽命威脅最大的因素卻鮮少受到關注** — 長壽方法往往過度聚焦於個人習慣的自主控制，卻忽略了氣候緊急狀態等更龐大的外部宏觀威脅。（[閱讀原文](https://www.theguardian.com/wellness/ng-interactive/2026/dec/10/supplements-climate-crisis)）
+- **AOC 退出總統大選，誰將代表 2028 年的進步派？｜專家座談** — 聯邦眾議員亞歷珊卓·歐加修-寇蒂茲決定參選參議員而非總統，對美國左翼是一大打擊，專家探討未來走向。（[閱讀原文](https://www.theguardian.com/commentisfree/2026/dec/10/aoc-progressives-2028)）
+- **歌手、罪人與糊塗蛋：比爾奈伊最佳 20 大演技角色排名！** — 為慶祝這位備受喜愛的英國男演員本週迎接 77 歲大壽，本文盤點了他演藝生涯中最精彩的 20 個銀幕角色。（[閱讀原文](https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked)）
 
 ---
 
@@ -32,15 +26,15 @@
 
 ### Bloomberg
 
-- **密蘇里州起訴美盛、營養國際及 CF Industries 等化肥巨頭涉嫌價格操縱** — 密蘇里州檢察長提起反壟斷訴訟，指控全球頂尖化肥生產商合謀限制氮、磷、鉀供應，藉此非法拉高價格坑殺農民。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-09/missouri-sues-mosaic-mos-nutrien-ntr-cf-cf-over-fertilizer-price-fixing)）
-- **華許對股市的冷淡言論促使華爾街重新評估聯準會托底政策** — 聯準會主席華許表明不太關注股市波動，向華爾街傳遞明確訊號：投資人切勿再指望聯準會出手支撐資產價格。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put)）
-- **12 月 10 日油市最新動態與分析** — 由於市場對供應充裕的預期抵消了中東油輪遭遇攻擊升級的擔憂，國際油價在清淡交易中保持平穩。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10)）
+- **12月11日最新石油市場新聞與分析** — 由於市場對供應強勁的預期，超越了中東油輪遭遇攻擊升級的擔憂，國際油價本週走勢面臨下跌壓力。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11)）
+- **人工智慧疑慮引發亞股重挫、債市走揚：市場盤點** — 由於市場對 AI 資金籌措的疑慮升高，加上聯準會可能進一步緊縮政策，導致科技股遭拋售，亞股應聲下挫，而資金則湧入債市避險。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates)）
+- **美國通膨僵固助長升息預期，黃金價格跌勢擴大** — 由於美國通膨數據持續僵固，鞏固了聯準會將進一步升息的市場預期，導致黃金價格在創下 9 月以來最大單日跌幅後持續走低。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets)）
 
 ### Financial Times
 
-- **輝達在延遲提交的財報中坦言，因 Megaspeed 相關事項遭到傳票調查** — 晶片巨頭輝達在執行長私生活醜聞曝光後揭露「重大內部控制缺失」，導致財報延期繳交，並坦承已收到相關傳票調查。（[閱讀原文](https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1)）
-- **阿波羅執行長警告：輝達動盪恐動搖人工智慧投資熱潮** — 馬克·羅溫指出，矽谷在資金與運算能力上過度依賴這家晶片大廠，隱含著不容忽視的市場風險。（[閱讀原文](https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1)）
-- **聯準會無懼川普施壓，宣布升息並釋出「鷹派」預測** — 儘管美國總統強烈要求大幅降息，聯準會仍於 2026 年第二度調高借貸成本，展現抗壓獨立性。（[閱讀原文](https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1)）
+- **艾森科特贏得信任投票，將於以色列籌組新政府** — 以色列國會議員支持前將領艾森科特組建聯合政府，成功打破班傑明尼坦雅胡長期把持的政治權力。（[閱讀原文](https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1)）
+- **艾森科特的下一道考驗：「修復」以色列** — 新任總理及其龐雜的聯合政府，上任後首要任務便是團結分裂的國家，並全面修復與國際社會的緊繃關係。（[閱讀原文](https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb?syn-25a6b1a6=1)）
+- **艾森科特內閣人事名單解析** — 這位以色列新任總理展現政治手腕，成功籌組了一個橫跨全國政治光譜的五黨聯合政府內閣。（[閱讀原文](https://www.ft.com/content/328f5aa4-21a5-4001-85f3-035e7789b348?syn-25a6b1a6=1)）
 
 ---
 
@@ -48,12 +42,12 @@
 
 ### TechCrunch
 
-- **輝達發布一連串警告，揭露多項業務隱憂** — 輝達官方最新財報揭露了大量業務問題與警告，範圍涵蓋出口合規、中國市場銷售及新雲端服務挑戰。（[閱讀原文](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)）
-- **前 X 產品主管創立名為 Foil 的信任基礎設施新創公司** — 隨著 AI 代理日益融入數位生活，這家新創公司旨在協助企業精準辨識優質機器人與惡意機器人。（[閱讀原文](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)）
-- **獲頂級創投青睞，AI 藥物開發新創 Valkai 估值達 15 億美元** — 由 29 歲創辦人帶領的 Valkai 宣布完成 B 輪融資，這家成立不到兩年的公司估值已飆升至 15 億美元。（[閱讀原文](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)）
+- **輝達股價完全吐回「黃仁勳效應」帶來的漲幅** — 輝達執行長黃仁勳於 11 月 23 日訪美受到英雄式歡迎，但不到三週後，輝達股價已將當時隨之而來的漲幅幾近全數吐回。（[閱讀原文](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)）
+- **發起網路抹黑行動實在不該這麼容易** — 比特幣支持者與 Cloudflare 在社群平台 X 上的奇特衝突已造成現實世界的影響，像這樣輕易製造恐慌的情況確實很不應該。（[閱讀原文](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/)）
+- **StrictlyVC 將造訪 Google 總部：2 月 4 日邀請 Astro Teller 與 Gideon Yu 與會** — 我們的 StrictlyVC 系列活動將於 2 月 4 日重返 Google 總部，邀請重量級嘉賓 Astro Teller 與 Gideon Yu 共同參與。（[閱讀原文](https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/)）
 
 ### Wired
 
-- **輝達警告黃仁勳醜聞恐帶來財務衝擊** — 在延遲提交的財報中，輝達揭露了政府調查的新細節，以及白宮在黃仁勳復職執行長過程中所扮演的角色。（[閱讀原文](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)）
-- **《沙丘：第三部》影評：這部電影氛圍滿點，但缺乏實質深度** — 丹尼·維勒納夫的沙丘系列完結篇視覺效果驚人，但角色與敘事卻缺乏讓它成為經典史詩的深度。（[閱讀原文](https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/)）
-- **霍華德·盧特尼克即將面臨嚴格質詢** — 美國國會調查人員正積極追查商務部是否曾向輝達洩露敏感資訊，相關聽證備受關注。（[閱讀原文](https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/)）
+- **美國對中晶片戰的真正核心問題，在輝達的喧囂中被模糊了** — 華府對於先進 AI 晶片被走私至中國感到憤怒，但各界對於「為何必須阻絕這些晶片」的實質討論卻明顯不足。（[閱讀原文](https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/)）
+- **黃仁勳的機密證詞惹毛眾議院情報委員會成員** — 在輝達執行長進行閉門作證後，共和黨議員派特・法隆直言這份工作有時會讓人感到作嘔。（[閱讀原文](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/)）
+- **輝達醜聞正在重塑這家晶片巨頭的商業模式** — 黃仁勳向美國議員表示，輝達將停止直接向特定客戶出售先進 AI 系統，藉此對其營運取得空前的監督權。（[閱讀原文](https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/)）
