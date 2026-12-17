@@ -1,30 +1,30 @@
-# 🌍 全球主流媒體每日新聞速覽（2026-12-16）
+# 🌍 全球主流媒體每日新聞速覽（2026-12-17）
 
 ## 🌍 國際綜合
 
 ### BBC World
 
-- **俄烏雙方展開開戰以來規模最大的戰俘交換** — 繼上個月雙方在阿布達比談判達成共識後，首批戰俘交換作業於週二在白俄羅斯順利進行。（[閱讀原文](https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss)）
-- **川普同意就BBC誹謗訴訟案在宣誓下接受詰問** — 在雙方律師於週二達成協議後，美國總統預計將於1月19日起接受保證書面與口頭證詞的詰問。（[閱讀原文](https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss)）
-- **Anthropic表示：人類無法跟上AI發展的速度的奇異點已經開始** — 共同創辦人傑克·克拉克表示，長期被AI領域先驅預測的所謂「奇異點」目前正在發生中。（[閱讀原文](https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss)）
+- **敘利亞南部遭以軍砲擊 造成4名聯合國維和人員身亡** — 以色列軍方表示，戈蘭高地的聯合國據點遭到砲火「無意中」擊中，導致數名尼泊爾籍維和人員不幸喪生。（[閱讀原文](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)）
+- **美方特使庫許納與維特考夫出席烏俄最大規模換囚行動** — 白elorussia白俄羅斯在週二至週三間進行了超過2000名戰俘的交換，這是烏俄戰爭爆發以來規模最大的一次。（[閱讀原文](https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss)）
+- **美國最高法院將審理川普涉毀謗珍·卡洛爾案的判決** — 美國總統川普先前於2024年被判須賠償作家珍·卡洛爾8300萬美元，因被控對其進行誹謗，最高法院將審理此案。（[閱讀原文](https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss)）
 
 ### The New York Times
 
-- **G20即時動態：川普表示將在與習近平的晚宴上討論人工智慧防護機制** — 美國總統川普在為期兩天的G20峰會結束時向記者說明其計畫，兩位領導人預定於今晚會面。（[閱讀原文](https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit)）
-- **美國制裁重創古巴農場，致使當地農業全面崩潰** — 半個多世紀的計畫經濟讓古巴農業體質脆弱，加上美國制裁與石油禁運，使糧食生產崩潰至戰時規模。（[閱讀原文](https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html)）
-- **加די·艾森科特如何突破政治謀略與欺詐，成為以色列總理** — 在前次選舉結果令人失望後，連加迪·艾森科特本人都認為勝算不高，但他克服重重障礙最終擊敗了納坦雅胡。（[閱讀原文](https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html)）
+- **能源危機延燒！伊朗全國學校、工廠與企業全面停工** — 身為天然氣產國的伊朗正遭受嚴重能源短缺打擊，長年政策失誤與投資不足的問題在戰事衝擊下全面爆發。（[閱讀原文](https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html)）
+- **艾森科特譴責以國反政府示威中的針對阿拉伯人暴力攻擊** — 以色列總理艾森科特將耶路撒冷的暴力事件歸咎於「毒性煽動」，其前任納坦雅胡數週來持續妖魔化阿拉伯政黨。（[閱讀原文](https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html)）
+- **海地黑幫突襲卡富爾失控 數千民眾冒險搭船逃難** — 海地針對卡富爾的大規模反黑幫攻勢未能保護當地五十萬平民，許多人被迫冒著生命危險乘船逃離家園。（[閱讀原文](https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html)）
 
 ### The Guardian
 
-- **說清楚：你洗澡時真的需要使用澡巾嗎？** — 皮膚科醫師針對社群媒體上關於是否該使用澡巾清潔身體的辯論發表專業看法，並分享其他最佳沐浴習慣。（[閱讀原文](https://www.theguardian.com/wellness/2026/dec/15/washcloth-showering-social-media-debate-dermatologists)）
-- **機率已成了一種威脅——但我拒絕被預測** — 從預測市場、大型語言模型到Spotify與末日機率，機率思考無所不在，作者對此感到十分反感。（[閱讀原文](https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future)）
-- **2026年最佳50部電視節目** — 英國衛報盤點2026年全球最優秀的電視節目，包含近年最佳情境喜劇、性感劇集的華麗回歸，以及跨越文類的精湛大作。（[閱讀原文](https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026)）
+- **范斯是否已經失去了問鼎美國總統大位的機會？** — 身為美國副總統的范斯夾在MAGA勢力與全美政治現實的夾縫中，他入主白宮的機會是否已經宣告破滅？（[閱讀原文](https://www.theguardian.com/us-news/2026/dec/16/jd-vance-campaign-maga-midterms)）
+- **2026年50大最佳專輯：第三名為 Fontaines DC《Dopamine Chamber》** — 愛爾蘭樂團 Fontaines DC 推出廣受好評的專輯，以合成器與詭譎氛圍擴展音樂風格，形塑出令人難忘的反烏托邦世界。（[閱讀原文](https://www.theguardian.com/music/2026/dec/16/the-50-best-albums-of-2026-no-3-fontaines-dc-dopamine-chamber)）
+- **獅子、女巫與菸草：為什麼梅莉·史翠普配音的亞斯藍聽起來像老菸槍？** — 三屆奧斯卡影后梅莉·史翠普在葛莉塔·潔薇執導的新片中聲演納尼亞傳奇的亞斯藍，但預告片釋出後，其沙啞的嗓音引發了外界的熱烈討論與揣測。（[閱讀原文](https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe)）
 
 ### Reuters (World)
 
-- **川普表示他曾就輝達黃仁勳一事與中國國家主席習近平談話** — 美國總統川普對外透露，他在與中國領導人習近平對話時，曾提及關於人工智慧晶片巨頭輝達執行長黃仁勳的相關話題。（[閱讀原文](https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5)）
-- **魯比歐在被拍到與拉夫羅夫交談後，為與俄羅斯的接觸辯護** — 美國國務卿魯比歐在照片曝光他與俄羅斯外交部長拉夫羅夫互動後，公開為美俄雙方的外交接觸與對話進行辯護。（[閱讀原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVhMeGpsWXdCdkNUSFdzZnBITkRfeVFUbWpUeF9lb0tLQ2huMmVGOUZtQ2xGRWRiZ2FleUNhTTNpNVBIWlJsdTFkV3BqeEY0TlVJZmltOEhrZHV0Qld4d3NXSmlMaUMwaV9FcTN1UzZwN1FHelFfb3VvdWR3bG5UR3lfNjlDd0JRck1lQ05vUkVqZjdw1DWWcQy4NlWjd5TVg2VnU?oc=5)）
-- **【獨家】澤倫斯基表示若俄羅斯停止戰爭，他準備卸任** — 烏克蘭總統澤倫斯基在接受外媒獨家專訪時表態，為了國家和平著想，若俄羅斯願意終止這場戰爭，他已準備好辭職下台。（[閱讀原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5)）
+- **川普告訴路透：若中國同意，他對人工智慧防護措施抱持開放態度，但貿易休兵仍具不確定性** — 美國總統當選人川普接受路透社專訪表示，只要中國同意相關規範，他願意考慮建立人工智慧安全防護機制，不過美中之間的貿易協議前景依然不明。（[閱讀原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpG?oc=5)）
+- **歐盟領袖在川普批評澤倫斯基後表達對烏克蘭的支持** — 在美國前總統川普針對烏克蘭總統澤倫斯基發表批評言論後，歐盟多位領導人迅速表態力挺，重申對烏克蘭堅定不移的政治與經濟支持。（[閱讀原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxOeE41c3FSNVptcC0xU1dnSFQydEZieWM1VTFiMEJCc2lwZW5CRlBRN2VRMmcxT1BxMFJWdVNHcFByQWY0MjhSY2twZXFLNHNqWmlUdndHN242bG5Vck5Nckdpc1k4Y2VmQUpNRFlHNU9lUEtfeWRzMElvWEFnWG5MS1JRSDRoN2twOUE0SFU4RjUxWW1y?oc=5)）
+- **加州警方查獲價值逾2億美元的遭竊輝達晶片** — 美國加州執法部門破獲一起重大竊盜案，成功追回價值超過兩億美元、遭偷竊的輝達（Nvidia）高階人工智慧晶片，並正深入調查幕後犯罪集團。（[閱讀原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJj?oc=5)）
 
 ---
 
@@ -32,15 +32,15 @@
 
 ### Bloomberg
 
-- **川普表示對普丁談話既不正面也不負面** — 美國總統川普在G20峰會閉幕記者會上表示，針對俄羅斯總統普丁演說的各方反應，他本身抱持既不正面也不負面的中立態度。（[閱讀原文](https://www.bloomberg.com/news/videos/2026-12-16/trump-says-he-wasn-t-positive-or-negative-on-putin)）
-- **習近平與高市早苗進行台灣關係惡化以來最長時間對話** — 中國國家主席習近平與日本首相高市早苗在G20峰會場邊進行了約90秒的交談，這是雙方因台灣議題關係惡化以來維持最久的對話。（[閱讀原文](https://www.bloomberg.com/news/videos/2026-12-16/xi-takaichi-hold-longest-talk-since-souring-of-ties-video)）
-- **帝國菸草拒絕收購提案後，日本菸草公司股價下跌** — 外媒報導帝國菸草公司已拒絕來自日本菸草與奧馳亞集團的聯合收購提案，消息傳出後導致日本菸草公司股價一度重挫近5%。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-16/japan-tobacco-shares-fall-after-imperial-rejects-initial-bid)）
+- **儘管利率攀升，澳洲失業率仍意外下降** — 澳洲11月失業率意外下滑，顯示在澳洲央行今年五度升息後，當地勞動市場依然展現出強韌的抗壓能力與成長動能。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-17/australian-unemployment-unexpectedly-falls-even-after-rate-hikes)）
+- **受美元走強與升息預期拖累金價下跌後，黃金價格隨後回穩** — 受美元走強以及聯準會可能進一步升息的市場預期影響，金價日前一度走低，但在週三隨後呈現回穩整理態勢。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength)）
+- **無視會計師事務所未簽署財報，日本電產股價因獲利展望上修而走高** — 日本電產（Nidec）在未能取得會計師事務所對財報正式簽證的情況下，仍因上調獲利財測並公布強勁的上半年表現，激勵公司股價逆勢上揚。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off)）
 
 ### Financial Times
 
-- **川普稱澤倫斯基應辭職以換取烏克蘭和平** — 隨著G20峰會畫下句點，美國總統川普公開表示烏克蘭總統澤倫斯基應該辭職，藉此確保烏克蘭能夠迎來長遠的和平。（[閱讀原文](https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1)）
-- **川習會的表面和氣掩蓋了美中之間深層的緊張關係** — 美中元首一年內歷史性地會晤了四次，雖然場面隆重但實質內容有限，難掩雙方根深蒂固的地緣政治緊張局勢。（[閱讀原文](https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1)）
-- **美國銀行股下滑，高利率與資安風險威脅「完美經濟」時代** — 由於市場擔憂借貸成本上升將使經濟降溫，美國主要放款機構指標自去年八月高點以來已下跌 22%。（[閱讀原文](https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1)）
+- **傳奇騙局：涉嫌詐欺的男子混入美伊會談** — 聲譽受損的前聯邦調查局（FBI）線人高拉夫·斯里瓦斯塔瓦（Gaurav Srivastava），利用其美國財政部的政商關係，包裝自己為華盛頓與德黑蘭之間的溝通管道。（[閱讀原文](https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1)）
+- **伊朗加劇荷姆茲海峽油輪攻擊力度，意圖打壓石油貿易** — 自美以發動最新衝突以來，商船遭遇了攻擊最為猛烈的一週，航運安全面臨嚴重威脅。（[閱讀原文](https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1)）
+- **聯準會高層警告：AI熱潮恐對金融穩定構成威脅** — 負責監管事務的副主席指出，支撐資料中心建設日益不透明的融資模式引發外界擔憂。（[閱讀原文](https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1)）
 
 ---
 
@@ -48,12 +48,12 @@
 
 ### TechCrunch
 
-- **三位前紅杉資本投資人募資 3.35 億美元，鎖定印度新創創辦人進行 20 筆投資** — 這家創投公司旨在支持印度創辦人，初始投資金額將從 500 萬美元到 3,000 萬美元不等。（[閱讀原文](https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/)）
-- **搖錢樹？Halter 的智慧項圈讓公司估值達到 53 億美元** — 儘管投資人近年來紛紛撤出農業科技領域，但顯然他們仍然很樂意押注在牛隻科技上。（[閱讀原文](https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/)）
-- **Allstate 終於坦承大規模技術故障是由 AI 驅動的網路攻擊所引起** — 這家保險巨頭表示仍在調查事件的範圍與影響，但堅稱預期不會造成重大的財務衝擊。（[閱讀原文](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)）
+- **前AI研究員指控 OpenAI 與 Anthropic 為保持競爭力而放寬安全標準** — 前研究員的宣誓書引發質疑，指出商業壓力與財務誘因恐削弱企業落實AI安全規範的能力。（[閱讀原文](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)）
+- **金融科技創投 Ribbit Capital 計劃透過三檔新基金籌集 15 億美元** — 知名創投 Ribbit Capital 推出三個新的投資工具，每檔基金的募資目標皆為 5 億美元。（[閱讀原文](https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/)）
+- **特斯拉啟動監管程序，力拼在加州推出自動駕駛計程車服務** — 特斯拉已申請無人駕駛測試許可，這是該州漫長監管審批流程中推出商用自動駕駛服務的第二步。（[閱讀原文](https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/)）
 
 ### Wired
 
-- **邊境巡邏隊探員因艾力克斯·普雷蒂命案被控謀殺罪** — 明尼蘇達州亨內平郡檢察官辦公室週二宣布起訴荷蘇·歐丘亞，這距離這名 37 歲護理師在明尼亞波利斯遭槍殺將近一年。（[閱讀原文](https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/)）
-- **特斯拉駕駛輔助系統在歐洲獲准上路——採用更誠實的名稱** — 這家車廠的「全自動輔助駕駛（受監督）」功能無法真正自動駕駛，因此在歐洲現在改名為「輔助駕駛」。（[閱讀原文](https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/)）
-- **若國會延長 FBI 的無令狀監控，卡什·帕特爾得感謝民主黨人** — 聯邦調查局局長排擠稽查人員並鎖定報導他的記者，為了延長聯邦調查局對美國人通訊的無令狀監控，共和黨人在今天的表決中需要民主黨人的支持。（[閱讀原文](https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/)）
+- **我的AI代理開始預測我的需求，這讓我感到恐懼** — AI代理變得極度聰明且具備強大主動性，一場爭奪這些數位助理控制權的競賽已然展開。（[閱讀原文](https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/)）
+- **為神祕疾病爭取保險給付的家長們，在 MAHA 運動中找到同盟** — 推動罕見疾病保險給付的家庭在地方議會與川普政府中獲得支持，但協助仍有其侷限性。（[閱讀原文](https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/)）
+- **日內瓦將向古柯鹼成癮者提供古柯鹼電子菸** — 這座瑞士城市將在一項為期一年的研究中，允許在監督下使用含有醫藥級古柯鹼的電子菸。（[閱讀原文](https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/)）
