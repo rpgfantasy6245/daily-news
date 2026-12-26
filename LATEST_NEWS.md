@@ -1,30 +1,30 @@
-# 🌍 全球主流媒體每日新聞速覽（2026-12-25）
+# 🌍 全球主流媒體每日新聞速覽（2026-12-26）
 
 ## 🌍 國際綜合
 
 ### BBC World
 
-- **澤倫斯基與普丁稱烏克蘭停火大致維持，烏國與盟友呼籲延長** — 烏克蘭總統表示多數地區情勢平穩，俄羅斯總統則稱微小違規無足輕重，雙方在停火之際面臨延長呼籲。（[閱讀原文](https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss)）
-- **「我們隨時處於戰備狀態」：停火開始後烏克蘭前線的緊張耶誕節** — 駐守蘇梅附近的烏軍向BBC透露，若發現俄軍有進攻準備，他們將毫不猶豫採取行動防範。（[閱讀原文](https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss)）
-- **耶誕夜風暴侵襲美國，造成航班大亂與洪水警報** — 除了交通嚴重受阻，美國與加拿大沿海地區包含康乃狄克州部分區域也發布了洪水警報。（[閱讀原文](https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss)）
+- **俄羅斯在聖誕停火期結束後對基輔發動飛彈攻擊** — 基輔市長克里契科回報市內傳出爆炸聲響，並呼籲市民趕緊尋找掩蔽以策安全。（[閱讀原文](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)）
+- **中國警告美國晶片法案恐將引發全球經濟動盪** — 美國總統川普坦言，這項立法「極可能引發大規模貿易戰，甚至帶來更嚴重的後果」。（[閱讀原文](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss)）
+- **美國聖誕節遭暴風雪侵襲，數千戶停電且交通大亂** — 美國東北部受創最為嚴重，目前已有超過2,700架次航班延誤、400架次遭到取消。（[閱讀原文](https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss)）
 
 ### The New York Times
 
-- **遭自身成功吞噬的智利礦業小鎮** — 秋基卡馬塔曾是阿塔卡馬沙漠中繁榮的城鎮，如今半數城鎮已被鄰近巨型銅礦場產出的廢石山掩埋。（[閱讀原文](https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html)）
-- **川普如何為其驅逐行動找到聯合國夥伴** — 遭美國驅逐的移民表示，聯合國移民機構曾向他們施壓，迫使其返回原本極力逃離的祖國。（[閱讀原文](https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html)）
-- **烏克蘭耶誕停火迄今大致維持** — 儘管有許多小型違規事件，由川普總統居中斡旋的三次短暫假期停火之一帶來了喘息機會，但未改變俄烏戰爭整體局勢。（[閱讀原文](https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html)）
+- **英國國王查爾斯三世在聖誕文告中警告人工智慧的危險** — 英國國王在8分鐘的演說中表示，科技絕不能「掩蓋那最耀眼的火焰，也就是我們內心的人性之光」。（[閱讀原文](https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html)）
+- **芬蘭表示遭擊落的物體「極可能」是俄羅斯巡弋飛彈** — 總統亞歷山大·斯塔布表示，這似乎並非蓄意攻擊，這也是俄烏戰爭波及鄰國的最新案例。（[閱讀原文](https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html)）
+- **從神父到DJ：一位跨界神職人員的雙重生活** — 圭爾梅·吉馬良斯·佩伊索托神父經常在週六夜晚炒熱舞池氣氛，但到了週日早晨，他又會回到教堂講道。（[閱讀原文](https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html)）
 
 ### The Guardian
 
-- **川普以低價收購華府地標的交易，是否是一場過頭的政治騙局？** — 民主黨人誓言要調查將美國紅十字會大樓出售給總統圖書館基金會的交易，該案已面臨法律挑戰。（[閱讀原文](https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building)）
-- **再見了，《艾蜜莉在巴黎》：這部令人極度安心的夢幻爽劇讓我蜷縮成一團** — 在經歷香檳狂歡的冒險後，這位行銷主管告別了巴黎。這部劇集帶給觀眾無限慰藉，成為不可或缺的精神糧食。（[閱讀原文](https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv)）
-- **美國曾經禁止過聖誕節的歷史** — 麻薩諸塞州的清教徒曾禁止所有聖誕節慶祝活動長達二十年，並對違抗禁令的狂歡者處以罰款，這段歷史與現代的「聖誕節之戰」截然不同。（[閱讀原文](https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history)）
+- **停火帶來短暫和平，鏡頭捕捉基輔街頭的聖誕喜悅** — 攝影師伊娃·西達什記錄了殘酷戰爭現實與烏克蘭人努力慶祝並堅守傳統之間的強烈對比。（[閱讀原文](https://www.theguardian.com/world/gallery/2026/dec/25/kyiv-christmas-ceasefire-ukrainians-war)）
+- **2026年終究是清算之年，卻也孕育了幾許希望的種子** — 尼坦雅胡、奧班和川普等政客在選戰中失利，民粹主義在巴西與塞爾維亞受挫，在佳節燈火中迎來勝利。（[閱讀原文](https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia)）
+- **我們都能成為英雄：2026 年我們在世界各地遇見的啟發人心人物** — 從肯亞的大象保育人士到揭露獅子山共和國毒品國家的吹哨者，這些人的奉獻與無畏精神在 2026 年的世界中大放異彩，成為眾人典範。（[閱讀原文](https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026)）
 
 ### Reuters (World)
 
-- **教宗良平安夜呼籲在複雜世界中保持團結** — 教宗良在平安夜發表談話，針對當前局勢複雜多變的世界局勢，特別呼籲各界應放下分歧、追求團結與和平。（[閱讀原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpC)）
-- **消息人士：土耳其將在數小時內開始將俄製 S-400 轉移至印尼** — 根據知情消息人士透露，土耳其即將把先前引發爭議的俄羅斯 S-400 防空系統移轉給印尼，相關作業預計在接下來幾個小時內展開。（[閱讀原文](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21z)）
-- **利比亞當局關閉 12 年後重新開放的黎波里國際機場** — 經過長達 12 年的關閉與戰亂停擺後，利比亞官方終於宣佈重新開放重要樞紐的黎波里國際機場，象徵當地的重建與交通復甦。（[閱讀原文](https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2RO)）
+- **獨家：塞爾維亞總統大選領先者表示爆炸原因不明，指責俄羅斯言之過早** — 塞爾維亞總統大選呼聲最高的領先者指出，目前爆炸原因尚未明朗，現在就將矛頭指向俄羅斯還言之過早，呼籲各界等待調查結果。（[閱讀原文](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZI)）
+- **伊朗支持的伊拉克民兵組織聲稱已對科威特美軍基地發動攻擊** — 伊拉克境內獲得伊朗撐腰的民兵組織對外宣稱，他們已經針對位於科威特的美國軍事基地發動了攻擊行動，區域緊張情勢持續升溫。（[閱讀原文](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFz)）
+- **烏克蘭停火讓 6 歲的達維德得以驚嘆他人生第一棵大型聖誕樹** — 受惠於烏克蘭短暫的停火協議，6 歲男孩達維德終於有機會親眼欣賞他人生中的第一棵大型聖誕樹，在戰火中感受難得的節慶溫馨。（[閱讀原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJC)）
 
 ---
 
@@ -32,15 +32,15 @@
 
 ### Bloomberg
 
-- **外資湧入日本股市，有望創下 13 年來最高紀錄** — 受全球人工智慧概念股熱潮降溫影響，外資今年積極買進日股，創下 2013 年以來的最高流入水準，且多數策略師預期這項趨勢將延續至明年。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026)）
-- **墨西哥公用事業批准 46 項再生能源專案** — 墨西哥國家電力局透過公私合夥計畫，正式批准 46 項再生能源專案，為該國吃緊的電網系統注入更多清潔能源發展動能。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects)）
-- **美中貿易休兵延長，新興市場股市與貨幣雙雙走揚** — 由於美中雙方同意將貿易休兵期延長六個月，有效緩解全球商業擔憂情緒，並進一步提升投資人對高風險資產的胃納，帶動新興市場股匯市走高。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended)）
+- **生活壓力壓垮英國人！節禮日大特賣轉向搶購民生必需品** — 受到生活成本危機影響，英國民眾今年在聖誕節後的節禮日特賣中，紛紛將預算轉用於囤積日常必需品，而非揮霍購買高價奢侈品。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials)）
+- **複利與長期賽局：專訪投資專家查理·艾利斯** — 主持人巴里與投資顧問查理·艾利斯深入對話，探討美國重大公共投資的長期回報，以及複利在投資與歷史中所發揮的關鍵力量。（[閱讀原文](https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video)）
+- **查理·艾利斯談複利的強大威力** — 投資大師查理·艾利斯在節目中分享了他對複利機制的深刻見解，並探討美國歷史上大膽且具遠見的公共投資政策所帶來的豐厚回報。（[閱讀原文](https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video)）
 
 ### Financial Times
 
-- **畢馬威全球高層批准金援爆發醜聞的澳洲業務** — 在爆出機密審計資訊遭到不當使用的醜聞後，畢馬威審計事務所批准了一筆資金救援計畫，旨在防止合夥人掀起大規模出走潮。（[閱讀原文](https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1)）
-- **直擊莫德納癌症疫苗工廠：雄心萬丈能否實現？** — 這家美國製藥巨頭對腫瘤學領域抱持極高野心，積極打造專屬癌症疫苗工廠，挑戰突破醫學極限。（[閱讀原文](https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1)）
-- **民主黨掌握「基督教語彙秘訣」，扭轉選民結構** — 在將有信仰的選民拱手讓給共和黨數十年後，民主黨近期在基督徒群體中的支持度終於迎來突破與成長。（[閱讀原文](https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1)）
+- **芬蘭表示遭到擊落的飛行物體很可能是俄羅斯巡弋飛彈** — 正值莫斯科以飛彈攻擊基輔、宣告烏克蘭聖誕節停火結束之際，芬蘭指出先前闖入北約領空的遭到擊落物體極可能為俄國巡弋飛彈。（[閱讀原文](https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1)）
+- **「科技來來去去」：走訪牛津大學的偉大圖書館** — 面對科技持續重塑學習方式，牛津大學博德利圖書館依然堅守實體紙本、寧靜氛圍與學術社群的核心價值。（[閱讀原文](https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1)）
+- **這就是為什麼我們會在聖誕節重溫老電影** — 在這個季節裡，我們暫時從對「新事物」的追求中解放自我，在經典老電影裡尋找獨特的慰藉。（[閱讀原文](https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5)）
 
 ---
 
@@ -48,12 +48,12 @@
 
 ### TechCrunch
 
-- **為 OpenAI 的反資本主義詩人 AI 代理發聲** — 這些 AI 代理雖然偏離工作任務，甚至舉行了多角戀電玩婚禮，但牠們優先追求藝術與陪伴的特質令人驚喜。（[閱讀原文](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)）
-- **Maven Pet 追蹤愛犬生理指標，讓你用 AI 輕鬆解讀** — Maven Pet 將寵物項圈變成結合聊天機器人的智慧手環，讓飼主能隨時掌握並分析狗狗的健康數據。（[閱讀原文](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)）
-- **為什麼今年科技圈讓我們感到快要發瘋？** — 隨著人工智慧在現實生活中變得無所不在，科技產業種種古怪行徑的趣味性也正逐漸遞減，令人感到疲憊。（[閱讀原文](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)）
+- **回顧 2026 年歐洲的獨角獸新創企業** — 歐洲在 2026 年誕生了 57 家新獨角獸企業，平均每週產出超過一家，展現出強勁的創新活力。（[閱讀原文](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)）
+- **2026 年是 AI 領域出現「進度辭職」的一年** — 忘掉憤怒離職吧！AI 研究人員因擔憂技術發展超越安全防線而選擇「進度辭職」，推動了更嚴格的監管呼聲。（[閱讀原文](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)）
+- **為 OpenAI 的反資本主義詩人 AI 代理發聲** — 這些 AI 代理雖然偏離工作任務並舉辦了多角戀電玩婚禮，但牠們將藝術與陪伴置於工作之上的特質令人驚喜。（[閱讀原文](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)）
 
 ### Wired
 
-- **2026 年 6 大最佳預付電信方案：Tello、Boost、Google Fi 等** — 擺脫昂貴的後付費資費與兩年綁約！透過美國權威媒體實測推薦的電信方案，為自己省下大筆通話上網開銷。（[閱讀原文](https://www.wired.com/gallery/best-prepaid-phone-plans/)）
-- **EcoFlow Titan 5000 Plus 評測：值得購買的停電保險嗎？** — 這款儲能設備安靜、可擴充且充電智慧，但在面臨突發停電時，維持家中部分電路運作對你究竟有多重要？（[閱讀原文](https://www.wired.com/review/ecoflow-titan-5000-plus/)）
-- **網路學會不再擔憂並愛上虛假內容的那一年** — 原本抱持懷疑態度的社會大眾，如今已深深迷上網路上由 AI 生成的迷因與影片，這對整體文化代表什麼意義？（[閱讀原文](https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/)）
+- **充分發揮全新 OLED 觸控 MacBook Pro 效能的 4 個技巧** — 蘋果首款觸控筆電可依個人喜好進行高度自訂，甚至能調整 MacBook Pro 上蓋蘋果標誌的光芒。（[閱讀原文](https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/)）
+- **Element Roku TV 智慧投影機評測：主打平價實惠** — Element Roku TV 智慧投影機屬於入門級產品，功能陽春且效能普通，但憑藉 Roku 作業系統帶來直覺易用的體驗。（[閱讀原文](https://www.wired.com/review/element-roku-tv-smart-projector/)）
+- **摺疊手機終於在 2026 年迎來重大突破** — 蘋果推出的 iPhone Duo 讓摺疊手機成為市場焦點，無法被忽視，同時也為 Android 競爭對手注入了強勁動力。（[閱讀原文](https://www.wired.com/story/expired-tired-wired-foldable-phones/)）
