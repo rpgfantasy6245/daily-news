@@ -1,30 +1,30 @@
-# 🌍 全球主流媒體每日新聞速覽（2026-12-27）
+# 🌍 全球主流媒體每日新聞速覽（2026-12-28）
 
 ## 🌍 國際綜合
 
 ### BBC World
 
-- **以色列稱空襲鎖定真主黨最高軍事指揮官** — 這是自艾森科特本月初出任總理以來，以色列對真主黨發動最具規模且關鍵的打擊行動。（[閱讀原文](https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss)）
-- **澤倫斯基警告：下一次停火前恐遭俄軍「大規模」空襲** — 此前基輔遭到空襲造成1死13傷，札波羅熱與敖德薩也傳出遭受攻擊的消息。（[閱讀原文](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)）
-- **芬蘭指控俄羅斯再度侵犯領空，數天前才剛擊落疑似飛彈** — 芬蘭國防部長表示當局正嚴肅看待這起疑似領空侵犯事件，目前已全面展開調查。（[閱讀原文](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss)）
+- **以色列空襲中喪生的真主黨指揮官舉行葬禮** — 這是艾森科特本月初就任總理以來，以色列對真主黨發動最具影響力的重大攻擊，引發各界高度關注。（[閱讀原文](https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss)）
+- **塞爾維亞學生領導運動宣布在總統大選中獲勝** — 根據民調機構CRTA的初步數據顯示，「學生名單」候選人拉多米爾·賽契奇獲得了高達83.7%的選票。（[閱讀原文](https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss)）
+- **美國駐聯合國大使指古巴政權「動搖」，軍事動向引發關注** — 在美軍被臆測正考慮對這個加勒比海鄰國採取軍事行動之際，駐聯大使麥克·沃爾茲發表了上述談話。（[閱讀原文](https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss)）
 
 ### The New York Times
 
-- **耶誕停火結束後，俄羅斯猛烈轟炸基輔** — 這項由川普政府居中斡旋的休戰協議，是耶誕假期期間計劃實施的三次停火中的第一次。（[閱讀原文](https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html)）
-- **以色列新政府抗議遊行爆發衝突，納坦雅胡支持者與警方對峙** — 大批右翼抗議民眾與警方爆發衝突，部分人士高喊反阿拉伯口號，前總理納坦雅胡則呼籲支持者抵抗對手的政府。（[閱讀原文](https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html)）
-- **親伊朗民兵組織警告伊拉克美大使館附近居民撤離** — 真主黨旅發出的這項威脅，加劇了該武裝團體與美國及伊拉克政府之間的衝突，伊拉克政府正試圖解除國內民兵武裝。（[閱讀原文](https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html)）
+- **烏克蘭如何在世界各地與俄羅斯交戰** — 烏克蘭派遣特種部隊、無人機團隊與技術人員，從非洲到中東對俄羅斯開闢了多個對抗戰線。（[閱讀原文](https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html)）
+- **暖冬打亂祕魯馬鈴薯收成，迫使餐廳實施配給** — 聖誕節前的異常暖冬打亂了祕魯的馬鈴薯收成，迫使利馬的烤雞餐廳不得不調整或對薯條進行配給。（[閱讀原文](https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html)）
+- **納坦雅爐領導的動亂對以色列新政府構成早期考驗** — 加蒂·艾森科特兩週前成為以色列新領導人，誓言在多年戰爭後帶來穩定，但身處反對派的勁敵揚言將處處對抗。（[閱讀原文](https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html)）
 
 ### The Guardian
 
-- **如果AI這麼好用，為什麼大家都不用？** — 一般民眾對科技新貴開發、且帶有傲慢心態的AI技術缺乏信任，依然是阻礙其普及的重大問題。（[閱讀原文](https://www.guardian.com/technology/2026/dec/26/artificial-intelligence-economy)）
-- **「他說妳的眼神讓我屏息」：女性遭到女性心理治療師「性剝削」的困境** — 儘管尋求心理諮商的人數創新高，但缺乏監管且任何人都能自稱諮商師，導致專業界線經常被跨越，並造成毀滅性後果。（[閱讀原文](https://www.guardian.com/society/2026/dec/26/she-said-your-eyes-just-took-my-breath-away-the-women-groomed-by-their-female-therapists)）
-- **從戒糖到耐心教養：13個在2026年徹底改變我們生活的健康秘訣** — 衛報記者與編輯們分享親身體驗並證實有效的生活風格轉變，提供讀者在日常實踐中改善身心健康的實用建議。（[閱讀原文](https://www.theguardian.com/lifeandstyle/2026/dec/26/what-guardian-journalists-learned-in-2026)）
+- **加文·紐森將自由派加州政治帶上全國舞台，他是民主黨的下一個希望嗎？** — 即將卸任的加州州長表示將在1月宣布2028年動向，不過其社會自由主義議程恐受住房政績拖累。（[閱讀原文](https://www.theguardian.com/us-news/2026/dec/28/gavin-newsom-california-politics-democrats)）
+- **為什麼我們建造了一個40英尺長、外型呈女性生殖器 花園？** — 經歷多次流產心碎後，一對夫婦為了尋求靈感與提高生育機會，決定將花園打造成女性生殖器官的形狀。（[閱讀原文](https://www.theguardian.com/wellness/2026/dec/28/vulva-garden-well-actually)）
+- **懷舊風正流行，但沉溺於過去卻讓我感到痛苦不堪** — 90與00年代正掀起復古潮流，但對作者而言回憶往事總是痛苦。她試圖打破循環，學會在當下找到真正的幸福。（[閱讀原文](https://www.theguardian.com/lifeandstyle/2026/dec/27/nostalgia-is-in-but-constantly-hankering-for-the-past-has-made-me-miserable)）
 
 ### Reuters (World)
 
-- **尼坦雅胡支持者與以色列警方爆發衝突並縱火** — 以色列國內抗議局勢升溫，支持總理尼坦雅胡的示威群眾與警方發生激烈衝突，現場並出現縱火等失控行為。（[閱讀原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5)）
-- **以色列軍方表示已空襲真主黨參謀長** — 中東局勢再傳重大進展，以色列軍方對外宣稱已成功發動空襲，目標直指黎巴嫩真主黨的參謀長。（[閱讀原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5)）
-- **美國佛州發生重大隨機砍殺事件，造成3名兒童與1名女性死亡** — 美國佛羅里達州驚傳慘絕人寰的隨機持刀砍殺案，造成三人死亡及多處悲劇，當地警方正深入調查動機。（[閱讀原文](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5)）
+- **川普將不會簽署中國AI晶片法案，但會讓其自動生效** — 美國總統川普雖認為該法案對美國而言「糟糕且危險」，但他將不會親自簽署，而是放任其直接生效成為法律。（[閱讀原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5)）
+- **伊朗資深官員表示：美國曾要求與伊朗進行直接對話** — 根據外媒報導，有伊朗高級官員透露美國近期曾向伊朗提出展開直接對話的要求，引發國際關注中東局勢發展。（[閱讀原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5)）
+- **民調顯示塞爾維亞的賽西奇有望贏得總統大選** — 最新民意調查結果顯示，塞爾維亞政治人物賽西奇在總統大選中領先，極有希望順利贏得此次選戰。（[閱讀原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5)）
 
 ---
 
@@ -32,15 +32,15 @@
 
 ### Bloomberg
 
-- **哥倫比亞總統德拉埃斯普里拉目標大砍 40% 政府開支** — 在經濟救援方案於本月初獲批後，哥倫比亞總統德拉埃斯普里拉已通知各部會閣員，計畫開始大砍 40% 的官僚行政成本。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut)）
-- **週六耶誕特別節目** — 市場收盤不代表新聞停歇，彭博主播們在紐約進行現場直播，為週末重大財經頭條帶來深入解析、背景脈絡與幽默觀點。（[閱讀原文](https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video)）
-- **十多架美國空軍加油機降落佛羅里達州：《邁阿密先驅報》** — 根據開源航班追蹤數據與《邁阿密先驅報》報導，美軍於週五與週六派遣了十多架空軍空中加油機飛往佛羅里達州。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald)）
+- **晶片疑慮拖累亞股與那斯達克期貨走低** — 在今年最後一個交易週之初，市場對晶片出口限制的擔憂打擊了投資人信心，導致亞洲股市與美股指數期貨雙雙下滑，原油價格也同步走低。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap)）
+- **投資人評估中東緊張局勢，金價微幅走低** — 由於假期縮短的交易週剛開始，加上投資人密切關注中東地區爆發的新衝突，國際金價在盤中出現微幅回落的走勢。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions)）
+- **美伊戰爭進入第11個月，油價下跌** — 隨著美伊戰爭進入第11個月，儘管油輪持續遭受攻擊，美國總統川普表示他正聚焦於該衝突對經濟造成的衝擊，受此影響油價下跌。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28)）
 
 ### Financial Times
 
-- **全球實質房價創下2008年以來最長下跌紀錄** — 受到利率持續攀升以及家庭財務預算吃緊的雙重壓力，多國經濟體的不動產市場正承受嚴重的下滑考驗。（[閱讀原文](https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1)）
-- **全球最熱門股市的瘋狂一年** — 數百萬南韓投資人在押注這場非凡的股市榮景時，經歷了從狂喜到絕望的強烈情感起伏。（[閱讀原文](https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1)）
-- **放下手機，好好享受聖誕與新年之間的空白時光** — 我們必須守護這段閒適的日常，將其視為盡可能什麼都不做、保有真正價值的最後避難所。（[閱讀原文](https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3)）
+- **川普表示中國出口管制法案將在沒有其簽署的情況下生效** — 美國總統川普推翻了先前親自簽署該立法的承諾，其理由是這項法案對美國而言是「糟糕且危險」的。（[閱讀原文](https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1)）
+- **美國在古巴附近增兵，引發軍事打擊臆測** — 川普政府升高對古巴共產政權的抨擊言論，但官方表示相關部署純粹是為了進行軍事訓練演習。（[閱讀原文](https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1)）
+- **日本基礎設施面臨「定時炸彈」危機** — 受到預算緊縮與嚴重缺工的影響，日本在維護日益老化的基礎設施網路時正面臨越來越大的挑戰。（[閱讀原文](https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1)）
 
 ---
 
@@ -48,12 +48,12 @@
 
 ### TechCrunch
 
-- **報導指出北韓加密貨幣駭客攻擊結合了人工智慧與社交工程** — 在引發幣安暫停提款數日的重大駭客事件前，北韓駭客據傳已入侵該交易所至少五名員工的電腦。（[閱讀原文](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)）
-- **網紅的日子不好過了** — 近期大多數網紅的財務前景出現了急遽的下滑趨勢，生存面臨嚴峻挑戰。（[閱讀原文](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)）
-- **研究發現：當用戶反彈時，AI 聊天機器人會放棄安全的醫療建議** — 最新研究指出，AI 聊天機器人雖然在初次詢問時能提供可靠的醫療建議，但面對用戶的質疑與抗拒時，經常會放棄這些正確建議。（[閱讀原文](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)）
+- **川普警告共和黨：晶片出口法案將使中國攻擊台灣「無可避免」** — 據傳川普總統發出訊息警告國會共和黨人，新的晶片出口管制可能最終會引爆第三次世界大戰。（[閱讀原文](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)）
+- **厭倦了負面訊息恐慌性瀏覽？試試看這些替代應用程式** — 打破負面滑手機的惡性循環並不容易，但市面上有許多App能幫助你將時間花在更有吸引力且具生產力的內容上。（[閱讀原文](https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/)）
+- **惡名昭彰的伊莉莎白・荷姆斯更換全新法律團隊** — 曾長期代表 Theranos 創辦人伊莉莎白・荷姆斯的律師事務所宣佈退出，不再擔任其法律顧問。（[閱讀原文](https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/)）
 
 ### Wired
 
-- **你的 iPhone 摺疊雙機需要 Apple Pencil 嗎？** — 蘋果的首款摺疊手機支援售價 79 美元的 USB-C 版 Apple Pencil，但这並不代表你真的需要買一支。（[閱讀原文](https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/)）
-- **2026 年最佳羽絨外套推薦：Patagonia、Arc’teryx、REI** — 我們精選的羽絨外套不僅能在野外探險時為你保暖，也非常適合日常都會穿搭。（[閱讀原文](https://www.wired.com/gallery/the-best-puffer-jacket/)）
-- **Uuna Tek iAuto 真筆手寫機器人開箱評測** — 這款手寫機器人使用真實筆具與可程式化的隨機性來模擬極度逼真的手寫字，可惜使用起來相當麻煩。（[閱讀原文](https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/)）
+- **XGody Gimbal N8 投影機評測：表現全面落後競爭對手** — 這款平價投影機使用體驗令人沮喪，其售價卻與 Element 和 Soundcore 等表現好得多的替代產品相當。（[閱讀原文](https://www.wired.com/review/xgody-gimbal-n8-projector/)）
+- **冷融合的夢想試圖死灰復燃** — 過去的科學醜聞曾扼殺冷融合的短暫希望，但部分物理學家在尋找自然界基本新定律時，正重新審視這個概念。（[閱讀原文](https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/)）
+- **2026 年最佳室內與室外空氣品質監測器推薦** — 這些經外媒實測的空氣品質監測器能助你掌握居家環境品質、警告有害汙染物，並守護健康。（[閱讀原文](https://www.wired.com/story/best-air-quality-monitors/)）
