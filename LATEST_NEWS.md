@@ -1,30 +1,30 @@
-# 🌍 全球主流媒體每日新聞速覽（2026-12-29）
+# 🌍 全球主流媒體每日新聞速覽（2026-12-30）
 
 ## 🌍 國際綜合
 
 ### BBC World
 
-- **哈希納返國計畫受挫，考驗印度對孟加拉的政治豪賭** — 哈希納企圖返國失敗，凸顯印度押寶人民聯盟的風險，並使德黑蘭與新德里的雙邊關係陷入緊張。（[閱讀原文](https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss)）
-- **川普表示不會簽署對AI晶片出口設限的法案** — 川普指出該法案將破壞美中關係，但他仍會讓法案在沒有其簽署的情況下通過生效。（[閱讀原文](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss)）
-- **新加坡成為全球首個在輝達晶片醜聞中起訴 Megaspeed 的國家** — 該公司因涉嫌走私晶片以及前高層與黃仁勳的緋聞而遭到當地政府的嚴密調查。（[閱讀原文](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss)）
+- **聯合國緊急會議中遭中俄猛烈批評，美國為攻擊古巴辯護** — 聯合國祕書長古特瑞斯指控美國對古巴的空襲違反國際法，而美國在面臨中俄強烈批評時仍為此軍事行動辯護。（[閱讀原文](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)）
+- **古巴人憂心忡忡，對美軍空襲後的局勢感到恐慌與不安** — 美軍對哈瓦那造船廠發動攻擊後，讓當地古巴民眾對於接下來可能發生的情勢發展感到強烈的不安與茫然。（[閱讀原文](https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss)）
+- **川普攻擊古巴後，民主黨人積極推動戰爭權力法案** — 美國民主黨高層表示無法接受川普政府對古巴空襲的理由，並威脅將透過立法手段刪減相關軍事預算。（[閱讀原文](https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss)）
 
 ### The New York Times
 
-- **即時更新：川普警告古巴領導層，並聲稱美國面臨「直接」威脅** — 美國空襲古巴軍事設施，使川普推翻共產政權的行動急劇升級；古巴則稱毫無危險並誓言捍衛主權。（[閱讀原文](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)）
-- **法國名主持人尼古拉·德莫朗陪伴聽眾多年後，終於公開了他的祕密** — 法國最受歡迎的廣播主持人之一尼古拉·德莫朗，在透露自己患有雙極性情感障礙後，成為心理健康的倡導者。（[閱讀原文](https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html)）
-- **台灣駁斥川普「台灣是中國一部分」的說法** — 川普在警告收緊對中高階AI晶片出口管制法案具危險性時，曾將台灣稱為「中國」，引發台灣政府強烈拒絕。（[閱讀原文](https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html)）
+- **即時更新：美國與古巴在聯合國會議上激烈交鋒** — 美國駐聯合國大使為哈瓦那遭受國際譴責的空襲辯護，古巴代表則強調古巴是個和平國家，無意也無力攻擊美國。（[閱讀原文](https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump)）
+- **真主黨利用敘利亞垮台的阿塞德政權遺留武器在國內重建** — 敘利亞阿塞德政權的倒台原被視為對黎巴嫩真主黨及伊朗的一大打擊，但調查發現真主黨竟利用殘存武器成功重建。（[閱讀原文](https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html)）
+- **許多古巴人比起後續攻擊，更擔憂眼前的日常生活溫飽** — 美軍的軍事行動讓哈瓦那居民反應兩極，有人震驚也有人興奮，但在那之後，人們更關心的還是日常生活的生存壓力。（[閱讀原文](https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html)）
 
 ### The Guardian
 
-- **川普的黑幫作風如今盯上了古巴，但這場新勒索比他想像的還要危險** — 美國總統正試圖重演委內瑞拉式的政權接管，卻完全忽視了當地現實與自身日漸削弱的政治地位。（[閱讀原文](https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover)）
-- **2026年你可能錯過的最佳電影** — 從英國浪漫喜劇到存在主義公路驚悚片，《衛報》影評人挑選出過去12個月內他們最喜愛的冷門佳片。（[閱讀原文](https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen)）
-- **口感濃郁香甜且備受矚目：英式太妃糖布丁迎來好萊塢式的華麗轉身** — 洛杉磯的廚師們為這道經典的英國甜點注入了獨特的全球風味，賦予其全新的現代面貌與精緻口感。（[閱讀原文](https://www.theguardian.com/us-news/2026/dec/28/sticky-toffee-pudding-california)）
+- **2027年吃12顆葡萄求好運？深入探索源自委內瑞拉文化的跨年習俗** — 身處美國的委內瑞拉人透過在跨年夜穿著黃色內衣等各種迷信儀式，表達對祖國文化的認同與思念。（[閱讀原文](https://www.theguardian.com/us-news/2026/dec/29/venezuelan-new-years-eve-rituals)）
+- **「在這裡很容易把乾淨空氣當成理所當然」：三座北歐首都如何成為全歐洲羨慕的對象** — 面對空氣汙染每年奪走歐盟約30萬人生命的問題，哥本哈根、斯德哥爾摩與赫爾辛基正帶頭改善空氣品質。（[閱讀原文](https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki)）
+- **「我不知該從何著手」：我們的工作室如何結合專業技能調查俄羅斯戰爭死傷** — 外國特派員與數據記者團隊緊密合作，透過外洩的數百萬份死亡證明，深入調查並揭露俄羅斯在戰爭中的實際死傷人數。（[閱讀原文](https://www.theguardian.com/membership/2026/dec/29/combining-different-skills-to-investigate-russias-war-deaths)）
 
 ### Reuters (World)
 
-- **美國曾嚴陣以待古巴的報復行動，但最終並未發生** — 路透社報導指出，美國先前已做好應對古巴反擊的準備，不過相關報復行動並未如預期般出現。（[閱讀原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5)）
-- **法國總統馬克宏譴責美國對古巴的空襲行動違反國際法** — 法國總統馬克宏公開表示，美國針對古巴發動的軍事打擊已明顯違反國際法規範，引發國際關注。（[閱讀原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5)）
-- **古巴總統狄亞斯-卡奈指控美國政府意圖「消滅」古巴** — 古巴總統狄亞斯-卡奈嚴厲譴責美國，指控華府當局採取敵對行動，其真正目的在於徹底消滅古巴。（[閱讀原文](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5)）
+- **北韓官媒報導：金正恩表示對川普抱持「良好感觀」** — 根據北韓官媒報導，北韓領導人金正恩在談話中透露，他對美國總統當選人川普保有良好的印象與正面感覺。（[閱讀原文](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XW2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3Rf)）
+- **獨家：消息人士稱川普曾聽取簡報，內容涉及以色列情報指控古巴無人機威脅** — 知情人士透露，美國總統當選人川普曾聽取以色列情報單位的簡報，內容指稱古巴境內存有潛在的無人機安全威脅。（[閱讀原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdo)）
+- **美國亞利桑那州國民兵兩架戰機在圖森機場跑道相撞** — 美國亞利桑那州空軍國民兵的兩架戰機，在圖森機場的跑道上發生相撞事故，引發各界對機場地面安全的關注。（[閱讀原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQw)）
 
 ---
 
@@ -32,15 +32,15 @@
 
 ### Bloomberg
 
-- **科技股領漲帶動亞洲股市走高，美元走弱** — 受科技類股強勁反彈激勵，加上市場對美國空襲古巴的初期擔憂緩解，亞洲股市迎來三個交易日首度上漲，美元則走弱。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates)）
-- **12月29日最新石油市場新聞與分析** — 由於中東航運持續遭受攻擊，且美伊外交折衝陷入僵局，國際油價走勢保持平穩。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29)）
-- **交易員看淡美對古空襲影響，黃金價格微幅走高** — 隨著美元漲勢收斂，且投資人淡化美國空襲古巴的市場衝擊，國際金價呈現微幅上揚走勢。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba)）
+- **12 月 30 日最新油市新聞與分析** — 美國原油庫存大幅增加的報告抵銷了中東局勢緊張帶來的擔憂，使得國際油價在盤中走勢保持平穩。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30)）
+- **亞洲股市走低、美債保持跌勢：市場總覽** — 受華爾街跌勢拖累，亞洲股市走低。美國可能對人工智慧開發商祭出網安限制，再次引發市場對熱門科技交易持續性的疑慮。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates)）
+- **美元創下 2024 年以來最佳年度表現，投資人押注未來將進一步走強** — 在聯準會可能採取鷹派立場與經濟成長強勁的預期心理下，美元正邁向 2024 年以來表現最好的一年，投資人也持續看好後市。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains)）
 
 ### Financial Times
 
-- **川普在美軍空襲後給予古巴「短暫」談判窗口** — 美國總統雖未明確提出具體要求，但表示若哈瓦那政府不同意進行談判，將下令採取進一步的軍事行動。（[閱讀原文](https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1)）
-- **川普擬因古巴動武與國會正面衝突** — 新任眾議院議長承諾提出限制軍事力量的動議，這將引發一場關於美國總統權力的激烈對抗。（[閱讀原文](https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1)）
-- **川普對古巴施壓行動的來龍去脈** — 自從美國軍方在一月逮捕委內瑞拉總統馬杜洛後，美國總統便將這個共產島國視為眼中釘。（[閱讀原文](https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1)）
+- **俄羅斯與中國譴責美國對古巴發動攻擊** — 聯合國安理會召開緊急會議之際，俄羅斯總統普丁在通話中向古巴領導人表達聲援，並強烈譴責美國的軍事打擊行動。（[閱讀原文](https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1)）
+- **具川普背景投資人的加拿大礦商 尋求重啟古巴業務** — 雪ritt國際公司代理執行長表示，集團正密切期盼能「盡快」獲得美國財政部的批准，以重啟在古巴的相關營運作業。（[閱讀原文](https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1)）
+- **民主黨人阻擋川普古巴政策 短期內手段有限** — 分析人士指出，國會即將上任的反對黨多數派，在三月中旬的預算僵局爆發前，缺乏穩操勝券的方式來阻止相關打擊行動。（[閱讀原文](https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1)）
 
 ---
 
@@ -48,12 +48,12 @@
 
 ### TechCrunch
 
-- **2027年人工智慧帶給勞工的「大禮」恐是更多待修補的安全漏洞** — AI尚未引發失業末日，但正壓縮初階工程師的生存空間，並增加市場對資安防禦人才的需求。（[閱讀原文](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)）
-- **一款猜字遊戲能掌控人工智慧嗎？** — Perplexity提供了一種精準評估前沿AI模型能力的方法，但實際操作並不如聽起來那麼簡單。（[閱讀原文](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)）
-- **Megaspeed 在新加坡面臨刑事指控** — 新加坡因涉嫌非法轉移約1.62億美元內含輝達晶片的伺服器，對涉入輝達醜聞的Megaspeed公司提出刑事起訴。（[閱讀原文](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)）
+- **Meta對外大吹人工智慧願景 私下AI高層卻持截然不同看法** — 如果你還以為世上有什麼秘密可言，不妨看看亞歷山大·王（Alexandr Wang）最近過得如何。（[閱讀原文](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)）
+- **深入追查與獨家報導：我們2026年最受喜愛的內幕新聞** — 以下是我們精選的熱門報導清單，涵蓋資安與國防、人工智慧、電動車與自駕車、創投以及氣候科技等領域。（[閱讀原文](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)）
+- **小鵬汽車執行長：人形機器人獲利未來可能超越電動車** — 小鵬汽車創辦人暨執行長何小鵬接受訪問表示，預期公司的人形機器人業務在三到四年內，獲利表現將超越汽車本業。（[閱讀原文](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)）
 
 ### Wired
 
-- **古巴「危險」無人機計畫的真相** — 專家指出川普政府公布的影像顯示，其無人機性能與航程有限，其中甚至包含看似來自中國的200美元平價無人機。（[閱讀原文](https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/)）
-- **我們所知道關於美國攻擊古巴的一切** — 華府表示摧毀了威脅其領土的無人機庫；古巴則否認擁有能攻擊美國的武器，並已宣布斷絕外交關係。（[閱讀原文](https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/)）
-- **6款電池續航力最強的筆記型電腦** — 受惠於更具能源效率的晶片，筆電電池續航力在過去幾年中大幅提升，這些是目前續航最持久的選擇。（[閱讀原文](https://www.wired.com/story/best-laptops-for-battery-life/)）
+- **Dell XPS 13 對決 Surface Laptop：兩款優秀筆電的深度評比** — 作者曾評測多代 XPS 13 與 Surface Laptop，這兩款產品屢屢登上推薦榜首，本文將詳細比較這兩款優秀筆電的差異。（[閱讀原文](https://www.wired.com/story/dell-xps-13-vs-surface-laptop/)）
+- **iFixit 的 Workbench：把手機變成你的專屬維修工作坊** — 這個專注於維修的組織推出全新方式，讓你能追蹤未來可能需要修復的所有物品，並輕鬆做好日常維護。（[閱讀原文](https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/)）
+- **Chromebook 對決傳統 PC 筆電：Chrome OS、Windows 與 Googlebook 怎麼選** — 本文提供你所有必須知道的關鍵資訊，協助你在 Chromebook、同價位的 Windows 筆電以及全新 Googlebook 之間做出最佳選擇。（[閱讀原文](https://www.wired.com/story/chromebooks-vs-windows-laptops/)）
