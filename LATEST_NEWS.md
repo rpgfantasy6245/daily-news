@@ -1,30 +1,30 @@
-# 🌍 全球主流媒體每日新聞速覽（2027-01-01）
+# 🌍 全球主流媒體每日新聞速覽（2027-01-02）
 
 ## 🌍 國際綜合
 
 ### BBC World
 
-- **川普調高對加拿大汽車關稅，貿易戰持續升級** — 專家指出，美國對加拿大提高汽車關稅恐將衝擊全球規模僅次於中國的北美汽車產業鏈。（[閱讀原文](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)）
-- **「古巴人最艱難的一年」：BBC直擊哈瓦那現況** — BBC記者深入古巴首都哈瓦那街頭報導，在經歷美軍空襲後，當地緊張局勢依舊居高不下。（[閱讀原文](https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss)）
-- **川普稱美國正積極協助受困古巴的美國公民撤離** — 美國總統表示接獲以色列情報指出古巴可能鎖定其佛州莊園，儘管以色列前總理否認此事。（[閱讀原文](https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss)）
+- **喀什米爾村民向BBC透露：他們曾徒手挖掘雪崩倖存者數日** — 由於行動網路斷訊且道路受阻，當地居民只能孤立無援地自行搜尋雪崩倖存者。（[閱讀原文](https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss)）
+- **直擊遭美軍空襲的哈瓦那造船廠** — 在美國發動攻擊數天後，BBC特派員威爾格蘭特帶領讀者一探遭到摧毀的古巴軍事設施與海軍造船廠內部。（[閱讀原文](https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss)）
+- **古巴稱美軍空襲之目標無人機僅用於「防禦」目的** — 該軍事複合體負責人表示，廠區內存放多達30架空中與50架海上無人機，但沒有任何一架是用於進攻。（[閱讀原文](https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss)）
 
 ### The New York Times
 
-- **直擊烏克蘭今年規模最大的反攻行動內幕** — 「鯨魚行動」展現出戰場主導權已不再一面倒向俄羅斯，烏軍正在前線發起重要反攻。（[閱讀原文](https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html)）
-- **德黑蘭的祕密計畫與關鍵失誤如何重塑伊朗戰爭** — 以美聯军早先的空襲擊斃了最高領袖哈米尼及高階將領，迫使伊朗政權啟動「110號計畫」。（[閱讀原文](https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html)）
-- **德國總理梅爾茨發表新年演說** — 政治聲勢受挫的德國總理梅爾茨透過新年演說，呼籲民眾保持耐心並凝聚國家自豪感。（[閱讀原文](https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html)）
+- **從美甲師到軍火製造商：烏克蘭無人機製造商發現隱藏的人才庫** — 烏克蘭蓬勃發展的國防工業正積極招募更多女性，而美甲師因具備精細的手部動作技巧，成為理想的人才來源。（[閱讀原文](https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html)）
+- **黎巴嫩稱真主黨抗議活動造成24名維安人員受傷** — 黎巴嫩軍方表示，隨著政府與伊朗支持的民兵組織真主黨之間長達一個月的對峙加劇，軍警人員遭到攻擊。（[閱讀原文](https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html)）
+- **致命喀什米爾雪崩發生前夕 村民曾警告上方山區有危險** — 印度救援人員迄今已尋獲5名倖存者與逾40具遺體。部分居民指出，當地政府曾無視他們在附近山脊修建防護欄的懇求。（[閱讀原文](https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html)）
 
 ### The Guardian
 
-- **她花30年重塑巴塔哥尼亞生態，科技巨頭入侵能摧毀她的心血嗎？** — 戶外品牌前執行長夫婦曾耗資數百萬在南美打造16座國家公園，但在AI與極右翼崛起下面臨挑戰。（[閱讀原文](https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai)）
-- **最美好的一年：93歲的現在永遠是最好的一年，我要盡情享受當下｜希拉·漢考克專欄** — 年事已高的作者專注於欣賞夕陽與玫瑰之美，並在享受生活之餘，持續探索優秀指揮家的魅力。（[閱讀原文](https://www.theguardian.com/commentisfree/2026/dec/31/best-year-93-current-pleasure-beauty-sunsets-roses)）
-- **Google 在 AI 競賽中將用戶同意視為「減速丘」，卻付出 10 億美元代價** — Google 為了急於擺脫 Gemini 的落後劣勢，在 AI 發展過程中忽視用戶同意，不僅強行推動業務，更導致了嚴重的策略失誤與財務代價。（[閱讀原文](https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent)）
+- **如何講AI黑話：「肉體代理人」、「具身代理」與其他38個適應新現實的術語** — 隨著「氛圍編程」等一連串專業術語進入大眾視野，本文為非科技背景的讀者提供詳細解析與說明。（[閱讀原文](https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition)）
+- **肌肉結實的中年男子（ROM）崛起背後原因為何？** — 從戈登拉姆齊到傑夫貝佐斯，身型健碩的中年男子正逐漸普及。究竟是什麼驅動了這股風潮，你又該如何加入他們的行列？（[閱讀原文](https://www.theguardian.com/lifeandstyle/2027/jan/01/rise-of-ripped-older-man-get-fit-later-life)）
+- **混凝土巨人：紐西蘭兩極化的粗獷主義建築圖輯** — 粗獷主義建築曾是戰後樂觀主義的象徵，隨著紐西蘭當地建材的融入，這門樸實的美學風格在當地演變出獨特的建築風貌。（[閱讀原文](https://www.theguardian.com/world/2027/jan/02/concrete-giants-new-zealands-divisive-brutalist-buildings-in-pictures)）
 
 ### Reuters (World)
 
-- **美國將加拿大乘用車關稅從 25% 調高至 35%** — 美國政府宣布進一步調高加拿大進口乘用車的關稅，從原先的 25% 大幅提升至 35%，恐將使雙邊貿易緊張情勢再度升溫。（[閱讀原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5)）
-- **川普敦促利用取締共產黨的冷戰時期法律進行聯邦調查** — 美國總統川普呼籲動用冷戰時期曾將共產黨列為非法的舊法，針對特定對象展開聯邦調查，此舉引發外界對法律工具化與政治打壓的疑慮。（[閱讀原文](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmEx?oc=5)）
-- **烏克蘭總統澤倫斯基解除前總司令扎盧日內駐英國大使職務** — 烏克蘭總統澤倫斯基正式撤換前軍方總司令扎盧日內的駐英國大使職務，這項人事異動再次引發外界對烏國高層動向與外交布局的關注。（[閱讀原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5)）
+- **川普表示美國對伊朗發動飛彈、空襲與無人機攻擊** — 美國總統川普對外表示，美軍已對伊朗境內發動包括飛彈、空襲及無人機在內的大規模軍事攻擊行動。（[閱讀原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0Jv)）
+- **Axios報導指以色列曾企圖暗殺伊朗最高領袖穆札巴·哈米尼** — 根據外媒 Axios 引述報導指出，以色列曾試圖對伊朗最高領袖穆札巴·哈米尼發動暗殺行動，引發國際高度關注。（[閱讀原文](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJh)）
+- **Axios記者稱美以對伊朗發動新一波攻擊** — 根據 Axios 記者報導，美國與以色列再度對伊朗發動最新一波空襲打擊，區域緊張情勢持續急遽升溫。（[閱讀原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3)）
 
 ---
 
@@ -32,15 +32,15 @@
 
 ### Bloomberg
 
-- **1987 年股市崩盤如何促成一段美好姻緣** — 首席經濟學家克蘭德爾回憶 1987 年見證股市崩盤的那天，以及這場金融動盪如何促使他向妻子求婚，並分享當時在節目中的完整訪談。（[閱讀原文](https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal)）
-- **分散投資策略在動盪的一年裡再度落後大盤** — 被市場稱為「多元化配置的熊市」持續印證其名，分散風險的投資組合在今年經歷劇烈波動後，報酬率依然落後於傳統股票表現。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year)）
-- **新興市場股市締造四年連漲紀錄，油價飆升預示新風險** — 隨著 2026 年接近尾聲，新興市場股票指數寫下連續四年上漲的紀錄，不過持續飆升的油價也為市場未來走勢敲響了風險警鐘。（[閱讀原文](https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk)）
+- **Odd Lots Podcast：盤點年度遭到過度炒作的故事** — 主持人崔西·阿洛威與喬·威森瑟爾在年度問答節目中，共同探討究竟是哪一個備受矚目的年度話題最終雷聲大雨點小。（[閱讀原文](https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-overblown)）
+- **D.E. Shaw 多重策略避險基金 2026 年報酬率飆升達 35.5%** — 在許多同行受到波動劇烈的債券市場與人工智慧股票熱潮疑慮衝擊時，避險基金巨頭 D.E. Shaw 去年創下亮眼的年度收益。（[閱讀原文](https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026)）
+- **Odd Lots Podcast：有哪些最需要深入探討的主題？** — 在這集節目中，聽眾向主持人提交了各種問題，探討那些他們渴望深入報導，卻在日常新聞週期中分身乏術的重要議題。（[閱讀原文](https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive)）
 
 ### Financial Times
 
-- **川普對加拿大汽車祭出 35% 關稅，貿易戰進一步升級** — 美國總統對加拿大進口車加徵 35% 關稅的決定，引來馬克卡尼等政界人士的嚴厲譴責，並恐將加劇當前的生活負擔危機。（[閱讀原文](https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1)）
-- **美股微幅收漲，寫下 2022 年以來表現最糟的一年** — 受到升息壓力與人工智慧支出疑慮影響，美國股市先前強勁的漲勢戛然而止，創下自 2022 年以來最黯淡的一年。（[閱讀原文](https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1)）
-- **美國民粹主義的新面孔** — 隨著藍領民主黨人紛紛挺身而出挑戰華府建制，美國政壇的民粹主義正展現出全新且不同的面貌。（[閱讀原文](https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1)）
+- **中東戰事再起，美以聯手對伊朗發動新一波空襲** — 隨著中東戰火再度點燃，美國與以色列對伊朗展開新一波打擊行動，德黑蘭當局則聲稱已對美以目標進行報復。（[閱讀原文](https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b)）
+- **2027年全球商業展望** — 探討各關鍵產業在未來幾年可能出現的權力板塊、利潤走向以及潛在的壓力點與挑戰。（[閱讀原文](https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1)）
+- **美軍空襲引發期待，邁阿密古巴流亡人士憂心再次落空** — 針對哈瓦那的軍事行動重燃了解除該島共產政權的希望，但也讓流亡人士擔心重蹈覆轍。（[閱讀原文](https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1)）
 
 ---
 
@@ -48,12 +48,12 @@
 
 ### TechCrunch
 
-- **政府趕在 2027 年前再敲定一筆新創股權投資** — 美國聯邦航空總署不僅付費委託這家 AI 新創協助紓解空中交通，現在更計畫取得該公司最高 10% 的股權。（[閱讀原文](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/)）
-- **人工智慧推導出連專家都感到奇特的全新數學理論** — 人工智慧現在似乎開始發展出屬於自己的原創想法，其中包括了一種連數學專家都覺得奇特的新型數學。（[閱讀原文](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)）
-- **AI 墳場：盤點黯然退場的專案與新創公司清單** — 從蘋果一再延宕的 Siri AI 到 OpenAI 混亂的超級應用程式發表，本文帶您回顧那些宣告失敗或未達預期的 AI 專案。（[閱讀原文](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)）
+- **不想戒掉社群媒體？教你如何重新掌控動態牆** — 完全戒除社群媒體並不容易，但如果你厭倦了目前的動態，可以透過幾個步驟重新拿回演算法的主導權。（[閱讀原文](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)）
+- **特殊目的收購公司（SPAC）重返市場，機器人製造商爭相採用** — 與特殊目的收購公司（SPAC）進行合併，在2026年成為企業進軍公開市場的熱門途徑。（[閱讀原文](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)）
+- **美國政府在2027年前夕再敲定一筆新創公司股權** — 美國聯邦航空總署（FAA）已付費請這家AI新創協助梳理空中交通，現在更有機會取得高達10%的股權。（[閱讀原文](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/)）
 
 ### Wired
 
-- **我為了迎接新年所更改的 6 個 App 設定** — 改善你與手機的關係不一定要戒掉它，不妨從重設動態牆並將惱人的噪音靜音開始做起。（[閱讀原文](https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/)）
-- **Razer Basilisk V4 Pro 評測：辦公與娛樂的絕佳選擇** — 超輕量滑鼠雖然適合電競，但像 Razer Basilisk V4 Pro 這樣功能全面的滑鼠，在工作與遊戲上同樣表現出色。（[閱讀原文](https://www.wired.com/review/razer-basilisk-v4-pro/)）
-- **2027 年最佳空氣清淨機：各房間實測推薦清單** — 透過我們的第一手實測，挑選最適合各房間的頂級空氣清淨機，全面保護你的居家環境免受過敏原侵害。（[閱讀原文](https://www.wired.com/story/best-air-purifiers/)）
+- **Hyte Y50 評測：一款散發無窮氛圍的電腦機殼** — Hyte 將其標誌性的全景魚缸設計壓低至100美元以下，同時保留了多項頂級功能。（[閱讀原文](https://www.wired.com/review/hyte-y50/)）
+- **2026年居家、旅行等最佳加濕器推薦** — 從適合臥室使用的靜音款式，到寒冷夜晚適用的溫霧型機種，這些都是會讓人想再次回購的加濕器。（[閱讀原文](https://www.wired.com/story/best-humidifiers/)）
+- **2027最佳隨身果汁機推薦：Ninja、Nutribullet** — 我們測試了8款無線果汁機處理蛋白奶昔與冷凍水果的能力，發現只有一款能直接將冰塊打成細緻雪花。（[閱讀原文](https://www.wired.com/story/best-portable-blenders-2027/)）
